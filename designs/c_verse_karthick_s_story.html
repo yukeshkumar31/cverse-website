@@ -1,0 +1,569 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C-VERSE — Karthick&#39;s Story (Founder)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-cobalt': '#2563EB',
+        'accent-amber': '#EB6A29',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    :root {
+      --cursor-x: 68%;
+      --cursor-y: 22%;
+    }
+    .cverse-grid-base {
+      background-image:
+        linear-gradient(to right, rgba(100, 116, 139, 0.065) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(100, 116, 139, 0.065) 1px, transparent 1px),
+        radial-gradient(circle at 1px 1px, rgba(37, 99, 235, 0.14) 1px, transparent 0);
+      background-size: 64px 64px, 64px 64px, 64px 64px;
+    }
+    html.dark .cverse-grid-base {
+      background-image:
+        linear-gradient(to right, rgba(141, 144, 160, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(141, 144, 160, 0.055) 1px, transparent 1px),
+        radial-gradient(circle at 1px 1px, rgba(180, 197, 255, 0.14) 1px, transparent 0);
+    }
+    .cverse-grid-reveal {
+      background-image:
+        linear-gradient(to right, rgba(37, 99, 235, 0.18) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(37, 99, 235, 0.18) 1px, transparent 1px),
+        radial-gradient(circle at 1px 1px, rgba(37, 99, 235, 0.42) 1.25px, transparent 0);
+      background-size: 64px 64px, 64px 64px, 64px 64px;
+      -webkit-mask-image: radial-gradient(380px circle at var(--cursor-x) var(--cursor-y), rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.35) 45%, transparent 78%);
+      mask-image: radial-gradient(380px circle at var(--cursor-x) var(--cursor-y), rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.35) 45%, transparent 78%);
+    }
+    html.dark .cverse-grid-reveal {
+      background-image:
+        linear-gradient(to right, rgba(180, 197, 255, 0.18) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(180, 197, 255, 0.18) 1px, transparent 1px),
+        radial-gradient(circle at 1px 1px, rgba(180, 197, 255, 0.45) 1.25px, transparent 0);
+    }
+    .cverse-surface-glow {
+      position: relative;
+      isolation: isolate;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), border-color 240ms ease;
+    }
+    .cverse-surface-glow::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 280ms ease;
+      background: radial-gradient(340px circle at var(--card-x, 50%) var(--card-y, 50%), rgba(37, 99, 235, 0.06), transparent 70%);
+      z-index: 0;
+    }
+    html.dark .cverse-surface-glow::before {
+      background: radial-gradient(340px circle at var(--card-x, 50%) var(--card-y, 50%), rgba(180, 197, 255, 0.075), transparent 70%);
+    }
+    .cverse-surface-glow:hover::before {
+      opacity: 1;
+    }
+    .cverse-surface-glow:hover {
+      transform: translateY(-2px);
+    }
+    .cverse-surface-glow > * {
+      position: relative;
+      z-index: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cverse-surface-glow:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div id="ambient-bg" aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+      <div class="absolute inset-0 cverse-grid-base"></div>
+      <div class="absolute inset-0 cverse-grid-reveal"></div>
+    </div>
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../c-verse-home/CVerseHome.html" class="inline-flex items-center gap-gutter-sm shrink-0" aria-label="C-VERSE Home">
+          <svg width="112" height="32" viewBox="0 0 112 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="109" height="29" rx="8" stroke="#2563EB" stroke-width="2.5"></rect>
+            <path d="M14 9L20 23L26 9" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M32 9H42M32 16H40M32 23H42M32 9V23" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M48 23V9H55C57.5 9 59 10.5 59 12.8C59 15 57.5 16.5 55 16.5H48M54.5 16.5L59.5 23" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M74 11.5C73 9.8 71.2 9 69 9C66 9 64.5 10.5 64.5 12.5C64.5 16.5 74.5 15 74.5 19.5C74.5 21.8 72.5 23 69.2 23C66.8 23 64.8 22 63.8 20.2" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M81 9H96M81 16H94M81 23H96" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xs p-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <a href="../c-verse-home/CVerseHome.html" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Hi</span>
+          </a>
+          <a href="../c-verse-home/CVerseHome.html#curriculum" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Curriculum</span>
+          </a>
+          <a href="../c-verse-projects/CVerseProjects.html" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="../c-verse-stories/CVerseStories.html" class="px-gutter-md py-1.5 rounded-full bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Stories</span>
+          </a>
+          <a href="../c-verse-games/CVerseGames.html" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Games</span>
+          </a>
+          <a href="../c-verse-home/CVerseHome.html#knock" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Knock</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div role="group" aria-label="Language selector" class="inline-flex items-center p-1 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <button type="button" data-lang="en" aria-pressed="true" class="lang-btn px-3 py-1 rounded-full bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface font-body text-label-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+            <button type="button" data-lang="ta" aria-pressed="false" class="lang-btn px-3 py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-body text-label-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">தமிழ்</span>
+            </button>
+          </div>
+
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle color theme" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span id="theme-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">light_mode</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 relative z-10">
+
+      <!-- Story Hero Split Card -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-section">
+        <div class="mb-gutter-lg">
+          <a href="../c-verse-stories/CVerseStories.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary dark:text-dark-primary hover:underline w-fit">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back to Stories</span>
+          </a>
+        </div>
+
+        <div class="cverse-surface-glow rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-7 p-gutter-xl md:p-section flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-6 h-px bg-brand-cobalt"></span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary">FOUNDER&#39;S STORY · KARTHICK GANESHN</span>
+                </div>
+
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface text-balance">From Patharai to C-VERSE: “Life has no dead ends.”</h1>
+
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+                  A visual journey from a village classroom in Tamil Nadu through mechanical engineering, early AI startups, mentoring builders, and engineering at Zoho—to creating C-VERSE.
+                </p>
+              </div>
+
+              <!-- Quick Chapter Jump Pills -->
+              <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">JUMP TO CHAPTER</span>
+                <nav aria-label="Story chapters" class="flex flex-wrap items-center gap-gutter-sm">
+                  <a href="#chapter-1" class="px-gutter-md py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface hover:border-dark-primary transition-colors duration-state-change">01 · Patharai Roots</a>
+                  <a href="#chapter-2" class="px-gutter-md py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface hover:border-dark-primary transition-colors duration-state-change">02 · Industry Gap</a>
+                  <a href="#chapter-3" class="px-gutter-md py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface hover:border-dark-primary transition-colors duration-state-change">03 · Delium AI</a>
+                  <a href="#chapter-4" class="px-gutter-md py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface hover:border-dark-primary transition-colors duration-state-change">04 · Mentoring &amp; Scale</a>
+                  <a href="#chapter-5" class="px-gutter-md py-1.5 rounded-full bg-brand-cobalt text-light-on-primary font-body text-label-sm hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">05 · Why C-VERSE</a>
+                </nav>
+              </div>
+            </div>
+
+            <!-- Right Hero Editorial Visual -->
+            <div class="lg:col-span-5 flex flex-col border-t lg:border-t-0 lg:border-l border-light-outline-variant dark:border-dark-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOZ-WUPnKp0LXsm-4nyRQh4wPZ2-ZgT_aNTVazsxHHUWWfqMNug21wTMh9Bwf7IJUCcjpytGh8ZrlPFPz0V_PJcPmLmC-EtSQW5kR7C-60-otwgYP9GM_McoPCIz5hfUjusw5LN5rvy482F5xLJVWTrwU9LmXtfpY3Yz6c9aMwO6rKpd9sdDUKPKNM7-CT5x_HsrNxYr3TDRM9lEy0Q1gUVYY4ulYJtr6ffPXTYkgyDMiy-Cs9VW_F-1cHICuDm5etBjY" alt="Editorial illustration showing the pathway from mechanical gears and notebooks to AI nodes, code screens, and mentoring" class="w-full h-72 lg:h-full object-cover">
+              <div class="p-gutter-lg bg-light-surface-container dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">Karthick Ganeshn · Founder</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-tertiary dark:text-accent-amber">PATHARAI → C-VERSE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Chapter Story Cards -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xl">
+
+        <!-- Chapter 01: Photo Left, Story Right -->
+        <article id="chapter-1" class="cverse-surface-glow rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-PrM3BgM9Z5sG88mxte7v3Hz1NQoH3SwdOHsVamdBdDcILnew0MW3POl_GP6o_5ElnjLr8elYEvbI6CrH49-n7clhrG5XdeE0Gy8QhOHyNAheztXu-Wjk_PA1DusRYIEn6B_8ZUite6Eh-bAAXAZmi9pWby6_FUrJBKaoZPXC_T7BT5N1_iNPexBnu7OqTOV9cryeaNHUWpvQYgoiDtE5n4kzCCMps6NRkzNy0UbY1C30q4Znc6ob2uhc" alt="Warm morning light over a study desk with mathematics notebooks in a quiet South Indian village" class="w-full h-72 lg:h-full object-cover">
+            </div>
+            <div class="lg:col-span-7 p-gutter-xl md:p-section flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary">CHAPTER 01 · ROOTS &amp; EARLY CURIOSITY</span>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">menu_book</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance">
+                  Growing up in Patharai with storytelling and mathematics
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  I am Karthick Ganeshn, from Patharai, a village in Tamil Nadu, driven by curiosity, creativity, and a constant desire to learn. My early education at Valliyappa Vidyalayam and Vani Vidyalaya shaped my values, while storytelling and mathematics nurtured my creative and analytical thinking.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">Patharai, Tamil Nadu</span>
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">Valliyappa Vidyalayam</span>
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">Vani Vidyalaya</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chapter 02: Story Left, Photo Right -->
+        <article id="chapter-2" class="cverse-surface-glow rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-7 p-gutter-xl md:p-section flex flex-col justify-between gap-gutter-lg order-2 lg:order-1">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary">CHAPTER 02 · DISCOVERING THE INDUSTRY GAP</span>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">precision_manufacturing</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance">
+                  From Mechanical Engineering to digital problem-solving
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  With a degree in Mechanical Engineering, I began my professional journey at Titan Company Limited, where I personally experienced the gap between academic education and real-world industry expectations. At TNPL, I developed a habit of looking beyond routine tasks—identifying problems, organising processes, and thinking about how they could be improved digitally. At Creative Infotech, I explored sales, understanding customer needs and the real value of technology.
+                </p>
+              </div>
+              <div class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">Key Turning Point: Titan Company Limited · TNPL · Creative Infotech</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-tertiary dark:text-accent-amber shrink-0">SYSTEMS MINDSET</span>
+              </div>
+            </div>
+            <div class="lg:col-span-5 order-1 lg:order-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXLjDfN79uyXIupTvSB92pH7pc1QpG0ydECD8X39BliCaxiEYxW5LC1Xkx3IDY7nDutohnG3CKceusKM5SRjHQNnOlSJGaRtf7bPyERvinb6d27VFweu6qBcSp0nA9qEabpiHJ--NAHB6yjLP-xGCfNHHlfZ3T5sGddvL4aABlVXwSbnLV-n8otAVIpJYQqwBLaDbdS4B05oCfUUI6v_wfyk2-rBdHwjcZAWWp_AXdelbkNGWxcblmypIQISN5" alt="Precision mechanical gears beside engineering blueprints and a modern laptop displaying digital system diagrams" class="w-full h-72 lg:h-full object-cover">
+            </div>
+          </div>
+        </article>
+
+        <!-- Chapter 03: Photo Left, Story Right -->
+        <article id="chapter-3" class="cverse-surface-glow rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeUMXzqOudigS3crwLNZ0LR_4PgRNUpdP56RbifEx7ZT2rf7CvWPD_CrKZGSsLmtpvhY5pRQ1dhpCcqPQzwWEsPe15EJx9PKBf-HBShqeqKth60s8DAc1iMBAuZ-5s0SCnLNqXVbTkKaGORQN_PhA1rTbnuOoocLoJupZrtzZYo9OKoSYNptHEPay9XkMN0ku6gPz3TczCoDnP3NiSIWVhr0dIKEN0Um0NlYXLNDh95713evmEVbw3Il8u69Y" alt="Startup software engineering workspace with dual monitors showing code and AI data graphs" class="w-full h-72 lg:h-full object-cover">
+            </div>
+            <div class="lg:col-span-7 p-gutter-xl md:p-section flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-tertiary dark:text-accent-amber">CHAPTER 03 · SOFTWARE, AI &amp; RECRUITMENT REALITIES</span>
+                  <span class="material-symbols-outlined text-light-tertiary dark:text-accent-amber" aria-hidden="true">neurology</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance">
+                  SSB Software, Delium, and seeing students struggle with execution
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  My transition into software began at SSB Software, learning practical engineering from experienced professionals. I later joined Delium, an AI-focused company, working on AI solutions long before generative AI became mainstream—and learning startup culture directly from its founders.
+                </p>
+                <div class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary">WHAT RECRUITMENT DRIVES REVEALED</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    Many students could answer theoretical questions effortlessly, yet struggled to apply their knowledge practically. It wasn’t just a gap I had faced after graduation—every batch was facing the same challenge.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Lesson learned at Delium</span>
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-light-tertiary dark:text-accent-amber">“Life has no dead ends.”</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chapter 04: Story Left, Photo Right -->
+        <article id="chapter-4" class="cverse-surface-glow rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-7 p-gutter-xl md:p-section flex flex-col justify-between gap-gutter-lg order-2 lg:order-1">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary">CHAPTER 04 · MENTORING, PRODUCTS &amp; SCALE</span>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">groups</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance">
+                  Leading teams, mentoring builders, and engineering at scale
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Returning to SSB Software as a Software Developer, Team Lead, Product Lead, and Trainer, I mentored aspiring developers to identify their own project ideas and turn them into working applications—while witnessing the early growth of SkillSort. I later joined GoFrugal as a Software Developer, followed by Zoho Corporation, gaining deep experience in backend engineering and large-scale systems.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">SSB Software · Lead &amp; Trainer</span>
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">SkillSort</span>
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">GoFrugal</span>
+                <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">Zoho Corporation</span>
+              </div>
+            </div>
+            <div class="lg:col-span-5 order-1 lg:order-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyUv_OO6xQdK-01V_usA6JtrISvp610HQ7n5UuwtbMdHiNKOjdFhAbKk3ZSWmBWHDpmQxljAi2qXWIjJ06NqnNQwZRpv6zGJUSfKKD60MJ9geCwtRMDHOrRDYH5MpSTa7wI1kvyTgqqX1JHddsf6_ULE82Ikr5YQaWSl9j_RtQFgLyw2_9vdzupW_dBUGRjqrayzZIztECBqys2DMmAYRsDNAHySNdmLplwEJgD6nFISvLm1eGjih21kwgANs" alt="Software lead mentoring young developers around a laptop and whiteboard in a studio" class="w-full h-72 lg:h-full object-cover">
+            </div>
+          </div>
+        </article>
+
+        <!-- Chapter 05: Closing Manifesto & CTA Card -->
+        <article id="chapter-5" class="cverse-surface-glow rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl md:p-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary">CHAPTER 05 · WHY C-VERSE EXISTS</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                Turning curiosity into the confidence to create.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Bringing together engineering, business, AI, mentoring, and creative exploration, one belief stayed constant: learning should give people the confidence and ability to build something of their own. C-VERSE exists to help the next generation explore technology through curiosity, creativity, and practical execution.
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col gap-gutter-md p-gutter-xl rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <blockquote class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">“Life has no dead ends.”</p>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary dark:text-dark-primary">Karthick Ganeshn · Founder, C-VERSE</span>
+              </blockquote>
+              <a href="../c-verse-home/CVerseHome.html#curriculum" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-brand-cobalt text-light-on-primary font-body text-label-lg hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Start with the Curriculum</span>
+              </a>
+              <a href="../c-verse-home/CVerseHome.html#knock" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-lg hover:border-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Knock to Connect</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">C-VERSE</span>
+          <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Think. Build. Evolve. · Let&#39;s Fun-Code.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../c-verse-home/CVerseHome.html" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Hi</a>
+          <a href="../c-verse-home/CVerseHome.html#curriculum" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Curriculum</a>
+          <a href="../c-verse-projects/CVerseProjects.html" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Projects</a>
+          <a href="../c-verse-stories/CVerseStories.html" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Stories</a>
+          <a href="../c-verse-games/CVerseGames.html" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Games</a>
+          <a href="../c-verse-home/CVerseHome.html#knock" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Knock</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      if (themeBtn && themeIcon) {
+        themeBtn.addEventListener('click', function () {
+          const isDark = htmlEl.classList.toggle('dark');
+          themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        });
+      }
+
+      const langBtns = document.querySelectorAll('.lang-btn');
+      langBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          langBtns.forEach(function (other) {
+            other.setAttribute('aria-pressed', 'false');
+            other.classList.remove('bg-light-on-surface', 'dark:bg-dark-on-surface', 'text-light-surface', 'dark:text-dark-surface');
+            other.classList.add('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.add('bg-light-on-surface', 'dark:bg-dark-on-surface', 'text-light-surface', 'dark:text-dark-surface');
+          btn.classList.remove('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+        });
+      });
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        const root = document.documentElement;
+        let targetX = window.innerWidth * 0.68;
+        let targetY = window.innerHeight * 0.22;
+        let currentX = targetX;
+        let currentY = targetY;
+        let rafId = null;
+
+        function updateAmbient() {
+          currentX += (targetX - currentX) * 0.14;
+          currentY += (targetY - currentY) * 0.14;
+          root.style.setProperty('--cursor-x', currentX.toFixed(1) + 'px');
+          root.style.setProperty('--cursor-y', currentY.toFixed(1) + 'px');
+          if (Math.abs(targetX - currentX) > 0.2 || Math.abs(targetY - currentY) > 0.2) {
+            rafId = window.requestAnimationFrame(updateAmbient);
+          } else {
+            rafId = null;
+          }
+        }
+
+        window.addEventListener('pointermove', function (e) {
+          targetX = e.clientX;
+          targetY = e.clientY;
+          if (!rafId) {
+            rafId = window.requestAnimationFrame(updateAmbient);
+          }
+        }, { passive: true });
+
+        document.querySelectorAll('.cverse-surface-glow').forEach(function (surface) {
+          surface.addEventListener('pointermove', function (e) {
+            const rect = surface.getBoundingClientRect();
+            surface.style.setProperty('--card-x', (e.clientX - rect.left).toFixed(1) + 'px');
+            surface.style.setProperty('--card-y', (e.clientY - rect.top).toFixed(1) + 'px');
+          }, { passive: true });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

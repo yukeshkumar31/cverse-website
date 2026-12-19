@@ -1,0 +1,3076 @@
+{
+  "brand": {
+    "name": "C-VERSE",
+    "tagline": {
+      "en": "THINK. BUILD. EVOLVE.",
+      "ta": "THINK. BUILD. EVOLVE."
+    },
+    "secondary": {
+      "en": "Let's Fun-Code.",
+      "ta": "Let's Fun-Code."
+    },
+    "positioning": {
+      "en": "A fun-learning technology platform and a bridge between education and IT.",
+      "ta": "மகிழ்ச்சியான கற்றல் தொழில்நுட்ப தளம்; கல்விக்கும் IT-க்கும் இடையிலான பாலம்."
+    },
+    "mission": {
+      "en": "Democratize the power to build technology.",
+      "ta": "தொழில்நுட்பத்தை உருவாக்கும் ஆற்றலை அனைவருக்கும் கொண்டு சேர்ப்பது."
+    },
+    "vision": {
+      "en": "Bridge education and execution so learners become thinkers, builders, and innovators.",
+      "ta": "கல்வியையும் செயலாக்கத்தையும் இணைத்து, கற்பவர்கள் சிந்திப்பவர்களாகவும் உருவாக்குபவர்களாகவும் புத்தாக்குநர்களாகவும் மாறச் செய்வது."
+    },
+    "audience": {
+      "en": "School students, college students, beginners, parents, and the public.",
+      "ta": "பள்ளி மாணவர்கள், கல்லூரி மாணவர்கள், தொடக்கநிலையினர், பெற்றோர் மற்றும் பொதுமக்கள்."
+    },
+    "logoSrc": "/logo.png",
+    "logoAlt": {
+      "en": "C-VERSE",
+      "ta": "C-VERSE"
+    }
+  },
+  "nav": {
+    "skip": {
+      "en": "Skip to content",
+      "ta": "உள்ளடக்கத்திற்குச் செல்"
+    },
+    "menu": {
+      "en": "Open menu",
+      "ta": "மெனு திற"
+    },
+    "close": {
+      "en": "Close menu",
+      "ta": "மெனு மூடு"
+    },
+    "items": [
+      {
+        "id": "hi",
+        "path": "/",
+        "label": {
+          "en": "Hi",
+          "ta": "Hi"
+        }
+      },
+      {
+        "id": "curriculum",
+        "path": "/curriculum",
+        "label": {
+          "en": "Curriculum",
+          "ta": "பாடத்திட்டம்"
+        }
+      },
+      {
+        "id": "projects",
+        "path": "/projects",
+        "label": {
+          "en": "Projects",
+          "ta": "திட்டங்கள்"
+        }
+      },
+      {
+        "id": "stories",
+        "path": "/stories",
+        "label": {
+          "en": "Stories",
+          "ta": "கதைகள்"
+        }
+      },
+      {
+        "id": "games",
+        "path": "/games",
+        "label": {
+          "en": "Games",
+          "ta": "விளையாட்டுகள்"
+        }
+      },
+      {
+        "id": "knock",
+        "path": "/knock",
+        "label": {
+          "en": "Knock",
+          "ta": "Knock"
+        }
+      }
+    ]
+  },
+  "theme": {
+    "toLight": {
+      "en": "Switch to light theme",
+      "ta": "ஒளி தோற்றத்திற்கு மாற்று"
+    },
+    "toDark": {
+      "en": "Switch to dark theme",
+      "ta": "இருள் தோற்றத்திற்கு மாற்று"
+    }
+  },
+  "footer": {
+    "explore": {
+      "en": "Explore",
+      "ta": "ஆராயுங்கள்"
+    },
+    "connect": {
+      "en": "Connect",
+      "ta": "இணைக"
+    },
+    "rights": {
+      "en": "© 2026 C-VERSE. All rights reserved.",
+      "ta": "© 2026 C-VERSE. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+    },
+    "privacy": {
+      "en": "Privacy Policy",
+      "ta": "தனியுரிமைக் கொள்கை"
+    },
+    "terms": {
+      "en": "Terms",
+      "ta": "விதிமுறைகள்"
+    }
+  },
+  "seo": {
+    "siteUrl": "https://cverse.co.in",
+    "hi": {
+      "title": {
+        "en": "Hi · C-VERSE",
+        "ta": "Hi · C-VERSE"
+      },
+      "description": {
+        "en": "C-VERSE is a fun-learning technology platform. THINK. BUILD. EVOLVE.",
+        "ta": "C-VERSE ஒரு மகிழ்ச்சியான கற்றல் தொழில்நுட்ப தளம். THINK. BUILD. EVOLVE."
+      }
+    },
+    "curriculum": {
+      "title": {
+        "en": "Curriculum · C-VERSE",
+        "ta": "பாடத்திட்டம் · C-VERSE"
+      },
+      "description": {
+        "en": "Six C-VERSE courses from Think Digital to Build Your WebApp.",
+        "ta": "Think Digital முதல் Build Your WebApp வரை ஆறு C-VERSE படிப்புகள்."
+      }
+    },
+    "projects": {
+      "title": {
+        "en": "Projects · C-VERSE",
+        "ta": "திட்டங்கள் · C-VERSE"
+      },
+      "description": {
+        "en": "Projects C-VERSE is directly involved in.",
+        "ta": "C-VERSE நேரடியாக ஈடுபடும் திட்டங்கள்."
+      }
+    },
+    "stories": {
+      "title": {
+        "en": "Stories · C-VERSE",
+        "ta": "கதைகள் · C-VERSE"
+      },
+      "description": {
+        "en": "Approved stories from C-VERSE people and experiences.",
+        "ta": "C-VERSE மக்கள் மற்றும் அனுபவங்களின் அங்கீகரிக்கப்பட்ட கதைகள்."
+      }
+    },
+    "games": {
+      "title": {
+        "en": "Games · C-VERSE",
+        "ta": "விளையாட்டுகள் · C-VERSE"
+      },
+      "description": {
+        "en": "Play, explore, and change browser games from C-VERSE.",
+        "ta": "C-VERSE உலாவி விளையாட்டுகளை விளையாடுங்கள், ஆராயுங்கள், மாற்றுங்கள்."
+      }
+    },
+    "knock": {
+      "title": {
+        "en": "Knock · C-VERSE",
+        "ta": "Knock · C-VERSE"
+      },
+      "description": {
+        "en": "Have something in mind? Knock. We are listening.",
+        "ta": "மனதில் ஏதேனும் உள்ளதா? Knock. நாங்கள் கேட்கிறோம்."
+      }
+    },
+    "privacy": {
+      "title": {
+        "en": "Privacy Policy · C-VERSE",
+        "ta": "தனியுரிமைக் கொள்கை · C-VERSE"
+      },
+      "description": {
+        "en": "How the C-VERSE website currently handles information.",
+        "ta": "C-VERSE வலைத்தளம் தற்போது தகவலை எவ்வாறு கையாள்கிறது."
+      }
+    },
+    "terms": {
+      "title": {
+        "en": "Terms · C-VERSE",
+        "ta": "விதிமுறைகள் · C-VERSE"
+      },
+      "description": {
+        "en": "Terms for using the C-VERSE website.",
+        "ta": "C-VERSE வலைத்தளத்தைப் பயன்படுத்துவதற்கான விதிமுறைகள்."
+      }
+    },
+    "notFound": {
+      "title": {
+        "en": "Page not found · C-VERSE",
+        "ta": "பக்கம் கிடைக்கவில்லை · C-VERSE"
+      },
+      "description": {
+        "en": "This page does not exist.",
+        "ta": "இந்தப் பக்கம் இல்லை."
+      }
+    }
+  },
+  "contact": {
+    "founder": {
+      "en": "Karthick Ganesan, Founder & Proprietor",
+      "ta": "கார்த்திக் கணேசன், நிறுவனர் & உரிமையாளர்"
+    },
+    "whatsappLabel": {
+      "en": "WhatsApp",
+      "ta": "WhatsApp"
+    },
+    "whatsappPrinted": "88838 24177",
+    "whatsappHref": "https://wa.me/918883824177",
+    "phoneLabel": {
+      "en": "Phone",
+      "ta": "தொலைபேசி"
+    },
+    "phonePrinted": "86103 28099",
+    "phoneHref": "tel:+918610328099",
+    "emailLabel": {
+      "en": "Email",
+      "ta": "மின்னஞ்சல்"
+    },
+    "email": "hi@cverse.co.in",
+    "emailHref": "mailto:hi@cverse.co.in",
+    "websiteLabel": {
+      "en": "Website",
+      "ta": "வலைத்தளம்"
+    },
+    "website": "https://cverse.co.in/",
+    "addressLabel": {
+      "en": "Address",
+      "ta": "முகவரி"
+    },
+    "address": {
+      "en": "C Verse, Veppadai Four Roads, Tiruchengodu Road, Namakkal – 638008, India",
+      "ta": "C Verse, வேப்பாடை ஃபோர் ரோட்ஸ், திருச்செங்கோடு ரோடு, நாமக்கல் – 638008, இந்தியா"
+    },
+    "gpsLabel": {
+      "en": "GPS",
+      "ta": "GPS"
+    },
+    "gps": "11.4056383666, 77.7898123850",
+    "mapsHref": "https://www.google.com/maps?q=11.4056383666,77.7898123850",
+    "mapsLabel": {
+      "en": "Open location in Google Maps",
+      "ta": "Google Maps-இல் இருப்பிடத்தைத் திற"
+    }
+  },
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": null
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": null
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": null
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "url": null
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": null
+    }
+  ],
+  "hi": {
+    "pending": true,
+    "pendingNote": {
+      "en": "The full owner-approved story sequence is still being prepared. The lines below use only approved C-VERSE statements.",
+      "ta": "உரிமையாளர் அங்கீகரித்த முழு கதை வரிசை இன்னும் தயாராகி வருகிறது. கீழுள்ள வரிகள் அங்கீகரிக்கப்பட்ட C-VERSE கூற்றுகளை மட்டுமே பயன்படுத்துகின்றன."
+    },
+    "beats": [
+      {
+        "kicker": {
+          "en": "C-VERSE",
+          "ta": "C-VERSE"
+        },
+        "title": {
+          "en": "THINK. BUILD. EVOLVE.",
+          "ta": "THINK. BUILD. EVOLVE."
+        },
+        "body": {
+          "en": "Let's Fun-Code.",
+          "ta": "Let's Fun-Code."
+        }
+      },
+      {
+        "kicker": {
+          "en": "Why we exist",
+          "ta": "நாங்கள் ஏன் இருக்கிறோம்"
+        },
+        "title": {
+          "en": "A bridge between education and IT.",
+          "ta": "கல்விக்கும் IT-க்கும் இடையிலான பாலம்."
+        },
+        "body": {
+          "en": "C-VERSE is a fun-learning technology platform, not only a course-selling site.",
+          "ta": "C-VERSE ஒரு மகிழ்ச்சியான கற்றல் தொழில்நுட்ப தளம்; பாடம் விற்கும் தளம் மட்டும் அல்ல."
+        }
+      },
+      {
+        "kicker": {
+          "en": "What we believe",
+          "ta": "நாங்கள் நம்புவது"
+        },
+        "title": {
+          "en": "Democratize the power to build technology.",
+          "ta": "தொழில்நுட்பத்தை உருவாக்கும் ஆற்றலை அனைவருக்கும்."
+        },
+        "body": {
+          "en": "Learners become thinkers, builders, and innovators when education meets execution.",
+          "ta": "கல்வி செயலாக்கத்துடன் சேரும்போது கற்பவர்கள் சிந்திப்பவர்களாகவும் உருவாக்குபவர்களாகவும் புத்தாக்குநர்களாகவும் மாறுகிறார்கள்."
+        }
+      },
+      {
+        "kicker": {
+          "en": "Who this is for",
+          "ta": "இது யாருக்காக"
+        },
+        "title": {
+          "en": "Explore, experiment, solve, build.",
+          "ta": "ஆராயுங்கள், பரிசோதியுங்கள், தீருங்கள், உருவாக்குங்கள்."
+        },
+        "body": {
+          "en": "School students, college students, beginners, parents, and the public.",
+          "ta": "பள்ளி மாணவர்கள், கல்லூரி மாணவர்கள், தொடக்கநிலையினர், பெற்றோர் மற்றும் பொதுமக்கள்."
+        }
+      },
+      {
+        "kicker": {
+          "en": "What we are building",
+          "ta": "நாங்கள் உருவாக்குவது"
+        },
+        "title": {
+          "en": "Curriculum, projects, stories, and games.",
+          "ta": "பாடத்திட்டம், திட்டங்கள், கதைகள், விளையாட்டுகள்."
+        },
+        "body": {
+          "en": "Start with the curriculum, then look around. When you are ready, Knock.",
+          "ta": "பாடத்திட்டத்தில் தொடங்குங்கள், பிறகு சுற்றிப் பாருங்கள். தயாரானதும் Knock செய்யுங்கள்."
+        }
+      }
+    ],
+    "replay": {
+      "en": "Replay",
+      "ta": "மீண்டும் இயக்கு"
+    },
+    "share": {
+      "en": "Share your thoughts",
+      "ta": "உங்கள் எண்ணங்களைப் பகிருங்கள்"
+    },
+    "shareSubject": {
+      "en": "Thoughts for C-VERSE",
+      "ta": "C-VERSE-க்கான எண்ணங்கள்"
+    },
+    "shareBody": {
+      "en": "Hi C-VERSE,\n\nI want to share:\n",
+      "ta": "வணக்கம் C-VERSE,\n\nநான் பகிர விரும்புவது:\n"
+    },
+    "exploreCurriculum": {
+      "en": "See the curriculum",
+      "ta": "பாடத்திட்டத்தைப் பாருங்கள்"
+    }
+  },
+  "curriculum": {
+    "kicker": {
+      "en": "Curriculum",
+      "ta": "பாடத்திட்டம்"
+    },
+    "title": {
+      "en": "Six courses. One path from thinking to building.",
+      "ta": "ஆறு படிப்புகள். சிந்தனையிலிருந்து உருவாக்கம் வரையிலான பாதை."
+    },
+    "body": {
+      "en": "Schedule: 5 days a week, 2 hours a day. 52 weeks, 260 days in total.",
+      "ta": "அட்டவணை: வாரத்தில் 5 நாட்கள், நாள் ஒன்றுக்கு 2 மணி நேரம். மொத்தம் 52 வாரங்கள், 260 நாட்கள்."
+    },
+    "stage": {
+      "en": "Stage",
+      "ta": "நிலை"
+    },
+    "duration": {
+      "en": "Duration",
+      "ta": "காலம்"
+    },
+    "days": {
+      "en": "Days",
+      "ta": "நாட்கள்"
+    },
+    "hours": {
+      "en": "Hours",
+      "ta": "மணிநேரம்"
+    },
+    "audience": {
+      "en": "Audience",
+      "ta": "யார் கற்கலாம்"
+    },
+    "outcomes": {
+      "en": "Focus",
+      "ta": "கவனம்"
+    },
+    "tech": {
+      "en": "Technologies",
+      "ta": "தொழில்நுட்பங்கள்"
+    },
+    "flagship": {
+      "en": "Flagship project",
+      "ta": "முதன்மைத் திட்டம்"
+    },
+    "language": {
+      "en": "Language",
+      "ta": "மொழி"
+    },
+    "subcourses": {
+      "en": "Sub-courses",
+      "ta": "துணைப் படிப்புகள்"
+    },
+    "dailyTopics": {
+      "en": "Daily topics",
+      "ta": "நாள்தோறும் தலைப்புகள்"
+    },
+    "dayLabel": {
+      "en": "Day",
+      "ta": "நாள்"
+    },
+    "back": {
+      "en": "All courses",
+      "ta": "அனைத்து படிப்புகளும்"
+    },
+    "standalone": {
+      "en": "Standalone",
+      "ta": "தனிப் படிப்பு"
+    },
+    "missingDayNote": {
+      "en": "Day 64 is missing in the source workbook and is omitted here until it is confirmed.",
+      "ta": "மூலப் பணிப்புத்தகத்தில் 64ஆம் நாள் இல்லை; உறுதிப்படுத்தப்படும் வரை இங்கே காட்டப்படவில்லை."
+    },
+    "weeks": {
+      "en": "wk",
+      "ta": "வாரம்"
+    },
+    "courses": [
+      {
+        "slug": "think-digital",
+        "number": 1,
+        "name": {
+          "en": "Think Digital",
+          "ta": "Think Digital"
+        },
+        "stage": "I",
+        "durationWeeks": 4,
+        "daysCount": 20,
+        "hours": 40,
+        "description": {
+          "en": "Logical, computational, problem-solving, and systems thinking. Unplugged: no computers, phones, or screens.",
+          "ta": "தர்க்க, கணினி, சிக்கல் தீர்வு மற்றும் அமைப்பு சிந்தனை. திரை இல்லாத பயிற்சி: கணினி, கைபேசி அல்லது திரை இல்லை."
+        },
+        "audience": {
+          "en": "Ages 11-16.",
+          "ta": "வயது 11-16."
+        },
+        "outcomes": [
+          {
+            "en": "Logical and computational thinking",
+            "ta": "தர்க்க மற்றும் கணினி சிந்தனை"
+          },
+          {
+            "en": "Problem-solving",
+            "ta": "சிக்கல் தீர்வு"
+          },
+          {
+            "en": "Systems thinking",
+            "ta": "அமைப்பு சிந்தனை"
+          }
+        ],
+        "technologies": [],
+        "flagship": null,
+        "language": null,
+        "subcourses": [],
+        "days": [
+          {
+            "day": 1,
+            "topic": {
+              "en": "The Black Box — Input, Process, Output (The Magic Machine)",
+              "ta": "கருப்புப் பெட்டி — உள்ளீடு, செயல்முறை, வெளியீடு (மேஜிக் மெஷின்)"
+            }
+          },
+          {
+            "day": 2,
+            "topic": {
+              "en": "The Human Robot — Sequencing and Precise Instructions",
+              "ta": "மனித ரோபோ — வரிசை மற்றும் துல்லியமான அறிவுறுத்தல்கள்"
+            }
+          },
+          {
+            "day": 3,
+            "topic": {
+              "en": "The Blueprint — Decomposition and Modular Subtasks",
+              "ta": "வரைபடம் — பிரித்தல் மற்றும் தொகுதிப் பணிகள்"
+            }
+          },
+          {
+            "day": 4,
+            "topic": {
+              "en": "Pattern Detectives — Pattern Recognition and Prediction",
+              "ta": "வடிவ துப்பறிவாளர்கள் — வடிவ அறிதல் மற்றும் கணிப்பு"
+            }
+          },
+          {
+            "day": 5,
+            "topic": {
+              "en": "The Secret Ledger — State and Memory Tracking",
+              "ta": "ரகசிய பதிவேடு — நிலை மற்றும் நினைவக கண்காணிப்பு"
+            }
+          },
+          {
+            "day": 6,
+            "topic": {
+              "en": "Recipes and Rules — Algorithms",
+              "ta": "சமையல் குறிப்புகளும் விதிகளும் — அல்காரிதம்கள்"
+            }
+          },
+          {
+            "day": 7,
+            "topic": {
+              "en": "Fork in the Road — Conditions",
+              "ta": "பாதையில் பிரிவு — நிபந்தனைகள்"
+            }
+          },
+          {
+            "day": 8,
+            "topic": {
+              "en": "The Loop of Doom — Iteration",
+              "ta": "மீளும் சுழற்சி — மறுசெயல்"
+            }
+          },
+          {
+            "day": 9,
+            "topic": {
+              "en": "The Secret Notation — Pseudocode",
+              "ta": "ரகசிய குறியீடு — போலிக்குறியீடு"
+            }
+          },
+          {
+            "day": 10,
+            "topic": {
+              "en": "The Master Debugger — Tracing and Error Correction",
+              "ta": "பிழைத்திருத்த நிபுணர் — தடமறிதல் மற்றும் பிழை திருத்தம்"
+            }
+          },
+          {
+            "day": 11,
+            "topic": {
+              "en": "The Library Challenge — Data Organisation",
+              "ta": "நூலக சவால் — தரவு ஒழுங்கமைப்பு"
+            }
+          },
+          {
+            "day": 12,
+            "topic": {
+              "en": "The Needle in a Haystack – Searching Algorithms",
+              "ta": "வைக்கோலில் ஊசி – தேடல் அல்காரிதம்கள்"
+            }
+          },
+          {
+            "day": 13,
+            "topic": {
+              "en": "The Truth Table Lab — AND, OR, NOT",
+              "ta": "உண்மை அட்டவணை ஆய்வகம் — AND, OR, NOT"
+            }
+          },
+          {
+            "day": 14,
+            "topic": {
+              "en": "Signal and Noise — Filtering Data",
+              "ta": "சமிக்ஞையும் இரைச்சலும் — தரவு வடிகட்டல்"
+            }
+          },
+          {
+            "day": 15,
+            "topic": {
+              "en": "Cause and Effect — Feedback Loops and Systems Thinking",
+              "ta": "காரணமும் விளைவும் — பின்னூட்ட சுழற்சிகளும் அமைப்பு சிந்தனையும்"
+            }
+          },
+          {
+            "day": 16,
+            "topic": {
+              "en": "Walk in Their Shoes — Empathy and Root Problem",
+              "ta": "அவர்கள் இடத்தில் நின்று பார் — பரிவும் மூலப் பிரச்சினையும்"
+            }
+          },
+          {
+            "day": 17,
+            "topic": {
+              "en": "Blueprint the Fix — Flowcharts and Decision Trees",
+              "ta": "தீர்வுக்கான வரைபடம் — ஓட்டப்படங்களும் முடிவு மரங்களும்"
+            }
+          },
+          {
+            "day": 18,
+            "topic": {
+              "en": "Low-Fidelity Prototyping – Building Solutions",
+              "ta": "எளிய மாதிரி உருவாக்கம் – தீர்வுகளைக் கட்டுதல்"
+            }
+          },
+          {
+            "day": 19,
+            "topic": {
+              "en": "Stress Test – Testing and Improvements",
+              "ta": "அழுத்தச் சோதனை – சோதனையும் மேம்பாடும்"
+            }
+          },
+          {
+            "day": 20,
+            "topic": {
+              "en": "Innovation Showcase — Capstone Presentation and Demonstration",
+              "ta": "புத்தாக்கக் காட்சி — இறுதி விளக்கக்காட்சி"
+            }
+          }
+        ],
+        "notes": []
+      },
+      {
+        "slug": "browser-games",
+        "number": 2,
+        "name": {
+          "en": "Browser Games",
+          "ta": "Browser Games"
+        },
+        "stage": "I",
+        "durationWeeks": 4,
+        "daysCount": 20,
+        "hours": 40,
+        "description": {
+          "en": "Learn web development fundamentals by building one complete browser game (Verse-Run).",
+          "ta": "ஒரு முழு உலாவி விளையாட்டை (Verse-Run) உருவாக்கி வலை மேம்பாட்டு அடிப்படைகளைக் கற்றல்."
+        },
+        "audience": null,
+        "outcomes": [
+          {
+            "en": "Web development fundamentals",
+            "ta": "வலை மேம்பாட்டு அடிப்படைகள்"
+          },
+          {
+            "en": "Build one complete browser game",
+            "ta": "ஒரு முழு உலாவி விளையாட்டை உருவாக்குதல்"
+          }
+        ],
+        "technologies": [],
+        "flagship": {
+          "en": "Verse-Run",
+          "ta": "Verse-Run"
+        },
+        "language": null,
+        "subcourses": [],
+        "days": [
+          {
+            "day": 1,
+            "topic": {
+              "en": "Introduction to Computers, Browsers and How Websites Work",
+              "ta": "கணினிகள், உலாவிகள் மற்றும் வலைத்தளங்கள் எப்படி இயங்குகின்றன"
+            }
+          },
+          {
+            "day": 2,
+            "topic": {
+              "en": "HTML — Structure of a Web Page",
+              "ta": "HTML — வலைப்பக்கத்தின் அமைப்பு"
+            }
+          },
+          {
+            "day": 3,
+            "topic": {
+              "en": "CSS — Styling and Visual Design",
+              "ta": "CSS — பாணியும் காட்சி வடிவமைப்பும்"
+            }
+          },
+          {
+            "day": 4,
+            "topic": {
+              "en": "CSS — Positioning, Layout and Animations",
+              "ta": "CSS — நிலைப்படுத்தல், தளவமைப்பு மற்றும் அசைவூட்டங்கள்"
+            }
+          },
+          {
+            "day": 5,
+            "topic": {
+              "en": "JavaScript — Introduction, Variables and Browser Events",
+              "ta": "JavaScript — அறிமுகம், மாறிகள் மற்றும் உலாவி நிகழ்வுகள்"
+            }
+          },
+          {
+            "day": 6,
+            "topic": {
+              "en": "Variables and Data Types",
+              "ta": "மாறிகளும் தரவு வகைகளும்"
+            }
+          },
+          {
+            "day": 7,
+            "topic": {
+              "en": "Operators and Conditional Statements",
+              "ta": "இயக்கிகளும் நிபந்தனைக் கூற்றுகளும்"
+            }
+          },
+          {
+            "day": 8,
+            "topic": {
+              "en": "Functions and Reusable Logic",
+              "ta": "செயற்கூறுகளும் மீண்டும் பயன்படும் தர்க்கமும்"
+            }
+          },
+          {
+            "day": 9,
+            "topic": {
+              "en": "Keyboard Events and Player Controls",
+              "ta": "விசைப்பலகை நிகழ்வுகளும் வீரர் கட்டுப்பாடுகளும்"
+            }
+          },
+          {
+            "day": 10,
+            "topic": {
+              "en": "Random Numbers and Arrays",
+              "ta": "சீரற்ற எண்களும் அணிகளும்"
+            }
+          },
+          {
+            "day": 11,
+            "topic": {
+              "en": "Timers and Game Loops",
+              "ta": "நேரங்காட்டிகளும் விளையாட்டு சுழற்சிகளும்"
+            }
+          },
+          {
+            "day": 12,
+            "topic": {
+              "en": "Player Movement and Position",
+              "ta": "வீரர் இயக்கமும் நிலையும்"
+            }
+          },
+          {
+            "day": 13,
+            "topic": {
+              "en": "Collision Detection",
+              "ta": "மோதல் கண்டறிதல்"
+            }
+          },
+          {
+            "day": 14,
+            "topic": {
+              "en": "Game States — Start, Play and Game Over",
+              "ta": "விளையாட்டு நிலைகள் — தொடக்கம், ஆட்டம், முடிவு"
+            }
+          },
+          {
+            "day": 15,
+            "topic": {
+              "en": "Score System and Increasing Difficulty",
+              "ta": "மதிப்பெண் அமைப்பும் அதிகரிக்கும் கடினமும்"
+            }
+          },
+          {
+            "day": 16,
+            "topic": {
+              "en": "Advanced Game Features and Obstacles",
+              "ta": "மேம்பட்ட விளையாட்டு அம்சங்களும் தடைகளும்"
+            }
+          },
+          {
+            "day": 17,
+            "topic": {
+              "en": "Sound Effects and Visual Effects",
+              "ta": "ஒலி விளைவுகளும் காட்சி விளைவுகளும்"
+            }
+          },
+          {
+            "day": 18,
+            "topic": {
+              "en": "Responsive Design and Mobile Controls",
+              "ta": "ஏற்பு வடிவமைப்பும் கைபேசி கட்டுப்பாடுகளும்"
+            }
+          },
+          {
+            "day": 19,
+            "topic": {
+              "en": "Testing, Debugging and Game Improvements",
+              "ta": "சோதனை, பிழைத்திருத்தம் மற்றும் விளையாட்டு மேம்பாடு"
+            }
+          },
+          {
+            "day": 20,
+            "topic": {
+              "en": "Deployment, Final Showcase and Game Demonstration",
+              "ta": "வெளியீடு, இறுதிக் காட்சி மற்றும் விளையாட்டு விளக்கம்"
+            }
+          }
+        ],
+        "notes": []
+      },
+      {
+        "slug": "computer-mathematics-dsa",
+        "number": 3,
+        "name": {
+          "en": "Computer Mathematics(DSA)",
+          "ta": "Computer Mathematics(DSA)"
+        },
+        "stage": "II",
+        "durationWeeks": 8,
+        "daysCount": 40,
+        "hours": 80,
+        "description": {
+          "en": "Problem-solving, algorithms, data structures, and optimisation.",
+          "ta": "சிக்கல் தீர்வு, அல்காரிதம்கள், தரவு கட்டமைப்புகள் மற்றும் மேம்படுத்தல்."
+        },
+        "audience": null,
+        "outcomes": [
+          {
+            "en": "Problem-solving",
+            "ta": "சிக்கல் தீர்வு"
+          },
+          {
+            "en": "Algorithms and data structures",
+            "ta": "அல்காரிதம்களும் தரவு கட்டமைப்புகளும்"
+          },
+          {
+            "en": "Optimisation",
+            "ta": "மேம்படுத்தல்"
+          }
+        ],
+        "technologies": [],
+        "flagship": null,
+        "language": {
+          "en": "Python",
+          "ta": "Python"
+        },
+        "subcourses": [
+          {
+            "slug": "dsa-foundations",
+            "name": {
+              "en": "DSA Foundations",
+              "ta": "DSA Foundations"
+            }
+          },
+          {
+            "slug": "advanced-data-structures",
+            "name": {
+              "en": "Advanced Data Structures",
+              "ta": "Advanced Data Structures"
+            }
+          }
+        ],
+        "days": [
+          {
+            "day": 1,
+            "topic": {
+              "en": "Introduction to DSA and Problem-Solving",
+              "ta": "DSA மற்றும் சிக்கல் தீர்வுக்கான அறிமுகம்"
+            }
+          },
+          {
+            "day": 2,
+            "topic": {
+              "en": "Algorithms and Flowcharts",
+              "ta": "அல்காரிதம்களும் ஓட்டப்படங்களும்"
+            }
+          },
+          {
+            "day": 3,
+            "topic": {
+              "en": "Python Programming Revision",
+              "ta": "Python நிரலாக்க மீள்பார்வை"
+            }
+          },
+          {
+            "day": 4,
+            "topic": {
+              "en": "Time and Space Complexity",
+              "ta": "நேர மற்றும் இட சிக்கல்தன்மை"
+            }
+          },
+          {
+            "day": 5,
+            "topic": {
+              "en": "Big O Notation",
+              "ta": "Big O குறியீடு"
+            }
+          },
+          {
+            "day": 6,
+            "topic": {
+              "en": "Arrays and Python Lists",
+              "ta": "அணிகளும் Python பட்டியல்களும்"
+            }
+          },
+          {
+            "day": 7,
+            "topic": {
+              "en": "Array Traversal and Operations",
+              "ta": "அணி உலாவலும் செயல்பாடுகளும்"
+            }
+          },
+          {
+            "day": 8,
+            "topic": {
+              "en": "Two-Dimensional Arrays and Matrices",
+              "ta": "இருபரிமாண அணிகளும் அணிக்கோவைகளும்"
+            }
+          },
+          {
+            "day": 9,
+            "topic": {
+              "en": "Strings and String Operations",
+              "ta": "சரங்களும் சர செயல்பாடுகளும்"
+            }
+          },
+          {
+            "day": 10,
+            "topic": {
+              "en": "Array and String Problem Patterns",
+              "ta": "அணி மற்றும் சர சிக்கல் வடிவங்கள்"
+            }
+          },
+          {
+            "day": 11,
+            "topic": {
+              "en": "Linear Search",
+              "ta": "நேரியல் தேடல்"
+            }
+          },
+          {
+            "day": 12,
+            "topic": {
+              "en": "Binary Search",
+              "ta": "இருமத் தேடல்"
+            }
+          },
+          {
+            "day": 13,
+            "topic": {
+              "en": "Bubble Sort and Selection Sort",
+              "ta": "குமிழி வரிசையாக்கமும் தேர்வு வரிசையாக்கமும்"
+            }
+          },
+          {
+            "day": 14,
+            "topic": {
+              "en": "Insertion Sort",
+              "ta": "செருகல் வரிசையாக்கம்"
+            }
+          },
+          {
+            "day": 15,
+            "topic": {
+              "en": "Merge Sort and Sorting Complexity",
+              "ta": "இணைப்பு வரிசையாக்கமும் வரிசையாக்க சிக்கல்தன்மையும்"
+            }
+          },
+          {
+            "day": 16,
+            "topic": {
+              "en": "Brute Force vs Optimisation",
+              "ta": "முழுமுயற்சி மற்றும் மேம்படுத்தல்"
+            }
+          },
+          {
+            "day": 17,
+            "topic": {
+              "en": "Two Pointers Technique",
+              "ta": "இரு சுட்டி நுட்பம்"
+            }
+          },
+          {
+            "day": 18,
+            "topic": {
+              "en": "Sliding Window Technique",
+              "ta": "நகரும் சாளர நுட்பம்"
+            }
+          },
+          {
+            "day": 19,
+            "topic": {
+              "en": "Prefix Sums and Frequency Counting",
+              "ta": "முன்னொட்டு கூட்டல்களும் அதிர்வெண் எண்ணிக்கையும்"
+            }
+          },
+          {
+            "day": 20,
+            "topic": {
+              "en": "Foundation Assessment & Mini Challenge",
+              "ta": "அடிப்படை மதிப்பீடு மற்றும் சிறு சவால்"
+            }
+          },
+          {
+            "day": 21,
+            "topic": {
+              "en": "Linked Lists and Nodes",
+              "ta": "இணைப்புப் பட்டியல்களும் கணுக்களும்"
+            }
+          },
+          {
+            "day": 22,
+            "topic": {
+              "en": "Singly and Doubly Linked Lists",
+              "ta": "ஒற்றை மற்றும் இரட்டை இணைப்புப் பட்டியல்கள்"
+            }
+          },
+          {
+            "day": 23,
+            "topic": {
+              "en": "Stack – LIFO Principle",
+              "ta": "அடுக்கு – LIFO கொள்கை"
+            }
+          },
+          {
+            "day": 24,
+            "topic": {
+              "en": "Stack Applications",
+              "ta": "அடுக்கு பயன்பாடுகள்"
+            }
+          },
+          {
+            "day": 25,
+            "topic": {
+              "en": "Queue – FIFO Principle",
+              "ta": "வரிசை – FIFO கொள்கை"
+            }
+          },
+          {
+            "day": 26,
+            "topic": {
+              "en": "Hash Tables and Dictionaries",
+              "ta": "ஹாஷ் அட்டவணைகளும் அகராதிகளும்"
+            }
+          },
+          {
+            "day": 27,
+            "topic": {
+              "en": "Sets and Hashing",
+              "ta": "கணங்களும் ஹாஷிங்கும்"
+            }
+          },
+          {
+            "day": 28,
+            "topic": {
+              "en": "Recursion Fundamentals",
+              "ta": "மறுசுழற்சி அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 29,
+            "topic": {
+              "en": "Call Stack and Recursive Problems",
+              "ta": "அழைப்பு அடுக்கும் மறுசுழற்சி சிக்கல்களும்"
+            }
+          },
+          {
+            "day": 30,
+            "topic": {
+              "en": "Backtracking Introduction",
+              "ta": "பின்நோக்கிச் செல்லும் முறை அறிமுகம்"
+            }
+          },
+          {
+            "day": 31,
+            "topic": {
+              "en": "Tree Fundamentals and Terminology",
+              "ta": "மர அடிப்படைகளும் சொற்களும்"
+            }
+          },
+          {
+            "day": 32,
+            "topic": {
+              "en": "Binary Trees and Traversals",
+              "ta": "இரும மரங்களும் உலாவல்களும்"
+            }
+          },
+          {
+            "day": 33,
+            "topic": {
+              "en": "Binary Search Trees",
+              "ta": "இருமத் தேடல் மரங்கள்"
+            }
+          },
+          {
+            "day": 34,
+            "topic": {
+              "en": "Heaps and Priority Queues",
+              "ta": "குவியல்களும் முன்னுரிமை வரிசைகளும்"
+            }
+          },
+          {
+            "day": 35,
+            "topic": {
+              "en": "Tree and Heap Problems",
+              "ta": "மர மற்றும் குவியல் சிக்கல்கள்"
+            }
+          },
+          {
+            "day": 36,
+            "topic": {
+              "en": "Graph Fundamentals and Representations",
+              "ta": "வரைபட அடிப்படைகளும் பிரதிநிதித்துவங்களும்"
+            }
+          },
+          {
+            "day": 37,
+            "topic": {
+              "en": "Graph Traversal – BFS and DFS",
+              "ta": "வரைபட உலாவல் – BFS மற்றும் DFS"
+            }
+          },
+          {
+            "day": 38,
+            "topic": {
+              "en": "Shortest Path Introduction – Dijkstra",
+              "ta": "குறுகிய பாதை அறிமுகம் – Dijkstra"
+            }
+          },
+          {
+            "day": 39,
+            "topic": {
+              "en": "Integrated DSA Problem-Solving",
+              "ta": "ஒருங்கிணைந்த DSA சிக்கல் தீர்வு"
+            }
+          },
+          {
+            "day": 40,
+            "topic": {
+              "en": "Final Assessment & DSA Showcase",
+              "ta": "இறுதி மதிப்பீடு மற்றும் DSA காட்சி"
+            }
+          }
+        ],
+        "notes": []
+      },
+      {
+        "slug": "build-your-website",
+        "number": 4,
+        "name": {
+          "en": "Build Your Website",
+          "ta": "Build Your Website"
+        },
+        "stage": "II",
+        "durationWeeks": 8,
+        "daysCount": 40,
+        "hours": 80,
+        "description": {
+          "en": "Frontend through a continuous project.",
+          "ta": "தொடர்ச்சியான திட்டத்தின் மூலம் முன்தளம்."
+        },
+        "audience": null,
+        "outcomes": [
+          {
+            "en": "Frontend development through a continuous project",
+            "ta": "தொடர் திட்டத்தின் மூலம் முன்தள மேம்பாடு"
+          }
+        ],
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Vite",
+          "Material UI"
+        ],
+        "flagship": {
+          "en": "Personal Portfolio Website",
+          "ta": "தனிப்பட்ட போர்ட்ஃபோலியோ வலைத்தளம்"
+        },
+        "language": null,
+        "subcourses": [
+          {
+            "slug": "web-foundations-react-fundamentals",
+            "name": {
+              "en": "Web Foundations & React Fundamentals",
+              "ta": "Web Foundations & React Fundamentals"
+            }
+          },
+          {
+            "slug": "react-application-development",
+            "name": {
+              "en": "React Application Development",
+              "ta": "React Application Development"
+            }
+          }
+        ],
+        "days": [
+          {
+            "day": 1,
+            "topic": {
+              "en": "Introduction to Web Development and Browsers",
+              "ta": "வலை மேம்பாடு மற்றும் உலாவிகள் அறிமுகம்"
+            }
+          },
+          {
+            "day": 2,
+            "topic": {
+              "en": "HTML Fundamentals and Page Structure",
+              "ta": "HTML அடிப்படைகளும் பக்க அமைப்பும்"
+            }
+          },
+          {
+            "day": 3,
+            "topic": {
+              "en": "CSS Fundamentals and Styling",
+              "ta": "CSS அடிப்படைகளும் பாணியும்"
+            }
+          },
+          {
+            "day": 4,
+            "topic": {
+              "en": "JavaScript Fundamentals and DOM",
+              "ta": "JavaScript அடிப்படைகளும் DOM-உம்"
+            }
+          },
+          {
+            "day": 5,
+            "topic": {
+              "en": "Portfolio Requirements and Project Blueprint",
+              "ta": "போர்ட்ஃபோலியோ தேவைகளும் திட்ட வரைபடமும்"
+            }
+          },
+          {
+            "day": 6,
+            "topic": {
+              "en": "Modern JavaScript — Variables and Data Types",
+              "ta": "நவீன JavaScript — மாறிகளும் தரவு வகைகளும்"
+            }
+          },
+          {
+            "day": 7,
+            "topic": {
+              "en": "Arrays and Objects",
+              "ta": "அணிகளும் பொருள்களும்"
+            }
+          },
+          {
+            "day": 8,
+            "topic": {
+              "en": "ES6+ Features — Destructuring and Spread",
+              "ta": "ES6+ அம்சங்கள் — பிரித்தலும் பரவலும்"
+            }
+          },
+          {
+            "day": 9,
+            "topic": {
+              "en": "JavaScript Modules and Error Handling",
+              "ta": "JavaScript தொகுதிகளும் பிழை கையாளுதலும்"
+            }
+          },
+          {
+            "day": 10,
+            "topic": {
+              "en": "Asynchronous JavaScript and Fetch API",
+              "ta": "ஒத்திசைவற்ற JavaScript மற்றும் Fetch API"
+            }
+          },
+          {
+            "day": 11,
+            "topic": {
+              "en": "React Introduction and Vite Setup",
+              "ta": "React அறிமுகமும் Vite அமைப்பும்"
+            }
+          },
+          {
+            "day": 12,
+            "topic": {
+              "en": "JSX and Components",
+              "ta": "JSX மற்றும் கூறுகள்"
+            }
+          },
+          {
+            "day": 13,
+            "topic": {
+              "en": "Props and Component Reusability",
+              "ta": "Props மற்றும் கூறு மறுபயன்பாடு"
+            }
+          },
+          {
+            "day": 14,
+            "topic": {
+              "en": "Component Architecture",
+              "ta": "கூறு கட்டமைப்பு"
+            }
+          },
+          {
+            "day": 15,
+            "topic": {
+              "en": "Portfolio React Structure",
+              "ta": "போர்ட்ஃபோலியோ React அமைப்பு"
+            }
+          },
+          {
+            "day": 16,
+            "topic": {
+              "en": "Event Handling in React",
+              "ta": "React-இல் நிகழ்வு கையாளுதல்"
+            }
+          },
+          {
+            "day": 17,
+            "topic": {
+              "en": "useState Hook",
+              "ta": "useState Hook"
+            }
+          },
+          {
+            "day": 18,
+            "topic": {
+              "en": "Conditional Rendering",
+              "ta": "நிபந்தனை காட்சி"
+            }
+          },
+          {
+            "day": 19,
+            "topic": {
+              "en": "Controlled Forms and Validation",
+              "ta": "கட்டுப்படுத்தப்பட்ட படிவங்களும் சரிபார்ப்பும்"
+            }
+          },
+          {
+            "day": 20,
+            "topic": {
+              "en": "React Fundamentals Assessment and Project Milestone",
+              "ta": "React அடிப்படை மதிப்பீடு மற்றும் திட்ட மைல்கல்"
+            }
+          },
+          {
+            "day": 21,
+            "topic": {
+              "en": "Lists & Keys",
+              "ta": "பட்டியல்களும் விசைகளும்"
+            }
+          },
+          {
+            "day": 22,
+            "topic": {
+              "en": "Forms Engineering",
+              "ta": "படிவப் பொறியியல்"
+            }
+          },
+          {
+            "day": 23,
+            "topic": {
+              "en": "Component Communication",
+              "ta": "கூறுகளுக்கிடையேயான தொடர்பு"
+            }
+          },
+          {
+            "day": 24,
+            "topic": {
+              "en": "React Hooks",
+              "ta": "React Hooks"
+            }
+          },
+          {
+            "day": 25,
+            "topic": {
+              "en": "Custom Hooks & Refactoring",
+              "ta": "தனிப்பயன் Hooks மற்றும் மறுசீரமைப்பு"
+            }
+          },
+          {
+            "day": 26,
+            "topic": {
+              "en": "React Router Introduction",
+              "ta": "React Router அறிமுகம்"
+            }
+          },
+          {
+            "day": 27,
+            "topic": {
+              "en": "Navigation and Dynamic Routes",
+              "ta": "வழிசெலுத்தலும் இயங்குநிலை பாதைகளும்"
+            }
+          },
+          {
+            "day": 28,
+            "topic": {
+              "en": "HTTP and API Integration",
+              "ta": "HTTP மற்றும் API ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 29,
+            "topic": {
+              "en": "Loading and Error States",
+              "ta": "ஏற்றும் மற்றும் பிழை நிலைகள்"
+            }
+          },
+          {
+            "day": 30,
+            "topic": {
+              "en": "API-Driven Portfolio Features",
+              "ta": "API அடிப்படையிலான போர்ட்ஃபோலியோ அம்சங்கள்"
+            }
+          },
+          {
+            "day": 31,
+            "topic": {
+              "en": "Material UI Introduction",
+              "ta": "Material UI அறிமுகம்"
+            }
+          },
+          {
+            "day": 32,
+            "topic": {
+              "en": "Material UI Components",
+              "ta": "Material UI கூறுகள்"
+            }
+          },
+          {
+            "day": 33,
+            "topic": {
+              "en": "Theming and Customisation",
+              "ta": "தீம் மற்றும் தனிப்பயனாக்கம்"
+            }
+          },
+          {
+            "day": 34,
+            "topic": {
+              "en": "Responsive Web Design",
+              "ta": "ஏற்பு வலை வடிவமைப்பு"
+            }
+          },
+          {
+            "day": 35,
+            "topic": {
+              "en": "Accessibility and UI Improvements",
+              "ta": "அணுகலும் UI மேம்பாடும்"
+            }
+          },
+          {
+            "day": 36,
+            "topic": {
+              "en": "Testing and Debugging",
+              "ta": "சோதனையும் பிழைத்திருத்தமும்"
+            }
+          },
+          {
+            "day": 37,
+            "topic": {
+              "en": "Performance Optimisation",
+              "ta": "செயல்திறன் மேம்படுத்தல்"
+            }
+          },
+          {
+            "day": 38,
+            "topic": {
+              "en": "Git and GitHub",
+              "ta": "Git மற்றும் GitHub"
+            }
+          },
+          {
+            "day": 39,
+            "topic": {
+              "en": "Website Deployment",
+              "ta": "வலைத்தள வெளியீடு"
+            }
+          },
+          {
+            "day": 40,
+            "topic": {
+              "en": "Final Portfolio Showcase and Assessment",
+              "ta": "இறுதி போர்ட்ஃபோலியோ காட்சி மற்றும் மதிப்பீடு"
+            }
+          }
+        ],
+        "notes": []
+      },
+      {
+        "slug": "build-your-backend",
+        "number": 5,
+        "name": {
+          "en": "Build your BackEnd",
+          "ta": "Build your BackEnd"
+        },
+        "stage": "II",
+        "durationWeeks": 12,
+        "daysCount": 60,
+        "hours": 120,
+        "description": {
+          "en": "Backend engineering, database architecture, API development, and production readiness.",
+          "ta": "பின்தளப் பொறியியல், தரவுத்தள கட்டமைப்பு, API மேம்பாடு மற்றும் தயாரிப்புத் தயார்நிலை."
+        },
+        "audience": null,
+        "outcomes": [
+          {
+            "en": "Backend engineering",
+            "ta": "பின்தளப் பொறியியல்"
+          },
+          {
+            "en": "Database architecture",
+            "ta": "தரவுத்தள கட்டமைப்பு"
+          },
+          {
+            "en": "API development and production readiness",
+            "ta": "API மேம்பாடும் தயாரிப்புத் தயார்நிலையும்"
+          }
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "SQLAlchemy",
+          "Alembic",
+          "Postman",
+          "Pytest"
+        ],
+        "flagship": {
+          "en": "Personal Expense Manager",
+          "ta": "தனிப்பட்ட செலவு மேலாளர்"
+        },
+        "language": null,
+        "subcourses": [
+          {
+            "slug": "backend-foundations",
+            "name": {
+              "en": "Backend Foundations",
+              "ta": "Backend Foundations"
+            }
+          },
+          {
+            "slug": "database-api-architecture",
+            "name": {
+              "en": "Database & API Architecture",
+              "ta": "Database & API Architecture"
+            }
+          },
+          {
+            "slug": "production-api-engineering",
+            "name": {
+              "en": "Production API Engineering",
+              "ta": "Production API Engineering"
+            }
+          }
+        ],
+        "days": [
+          {
+            "day": 1,
+            "topic": {
+              "en": "Introduction to Backend Development",
+              "ta": "பின்தள மேம்பாட்டு அறிமுகம்"
+            }
+          },
+          {
+            "day": 2,
+            "topic": {
+              "en": "HTTP Protocol and Request-Response Cycle",
+              "ta": "HTTP நெறிமுறையும் கோரிக்கை-பதில் சுழற்சியும்"
+            }
+          },
+          {
+            "day": 3,
+            "topic": {
+              "en": "REST API and JSON",
+              "ta": "REST API மற்றும் JSON"
+            }
+          },
+          {
+            "day": 4,
+            "topic": {
+              "en": "Introduction to FastAPI and Environment Setup",
+              "ta": "FastAPI அறிமுகமும் சூழல் அமைப்பும்"
+            }
+          },
+          {
+            "day": 5,
+            "topic": {
+              "en": "Postman and First API",
+              "ta": "Postman மற்றும் முதல் API"
+            }
+          },
+          {
+            "day": 6,
+            "topic": {
+              "en": "FastAPI Routes and Endpoints",
+              "ta": "FastAPI பாதைகளும் முனைகளும்"
+            }
+          },
+          {
+            "day": 7,
+            "topic": {
+              "en": "HTTP Methods",
+              "ta": "HTTP முறைகள்"
+            }
+          },
+          {
+            "day": 8,
+            "topic": {
+              "en": "Path and Query Parameters",
+              "ta": "பாதை மற்றும் வினவல் அளவுருக்கள்"
+            }
+          },
+          {
+            "day": 9,
+            "topic": {
+              "en": "Pydantic Models and Validation",
+              "ta": "Pydantic மாதிரிகளும் சரிபார்ப்பும்"
+            }
+          },
+          {
+            "day": 10,
+            "topic": {
+              "en": "API Responses and Status Codes",
+              "ta": "API பதில்களும் நிலைக் குறியீடுகளும்"
+            }
+          },
+          {
+            "day": 11,
+            "topic": {
+              "en": "Python OOP Revision",
+              "ta": "Python OOP மீள்பார்வை"
+            }
+          },
+          {
+            "day": 12,
+            "topic": {
+              "en": "Controllers and Services",
+              "ta": "கட்டுப்படுத்திகளும் சேவைகளும்"
+            }
+          },
+          {
+            "day": 13,
+            "topic": {
+              "en": "CRUD Operations",
+              "ta": "CRUD செயல்பாடுகள்"
+            }
+          },
+          {
+            "day": 14,
+            "topic": {
+              "en": "Error Handling and Exceptions",
+              "ta": "பிழை கையாளுதலும் விதிவிலக்குகளும்"
+            }
+          },
+          {
+            "day": 15,
+            "topic": {
+              "en": "API Documentation with Swagger",
+              "ta": "Swagger மூலம் API ஆவணப்படுத்தல்"
+            }
+          },
+          {
+            "day": 16,
+            "topic": {
+              "en": "Project Requirement Analysis",
+              "ta": "திட்டத் தேவை பகுப்பாய்வு"
+            }
+          },
+          {
+            "day": 17,
+            "topic": {
+              "en": "Entity and API Identification",
+              "ta": "பொருள் மற்றும் API அடையாளம்"
+            }
+          },
+          {
+            "day": 18,
+            "topic": {
+              "en": "API Design and Implementation",
+              "ta": "API வடிவமைப்பும் செயலாக்கமும்"
+            }
+          },
+          {
+            "day": 19,
+            "topic": {
+              "en": "Backend Project Integration",
+              "ta": "பின்தள திட்ட ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 20,
+            "topic": {
+              "en": "Backend Foundations Assessment",
+              "ta": "பின்தள அடிப்படை மதிப்பீடு"
+            }
+          },
+          {
+            "day": 21,
+            "topic": {
+              "en": "PostgreSQL Introduction",
+              "ta": "PostgreSQL அறிமுகம்"
+            }
+          },
+          {
+            "day": 22,
+            "topic": {
+              "en": "SQL Queries and Database Operations",
+              "ta": "SQL வினவல்களும் தரவுத்தள செயல்பாடுகளும்"
+            }
+          },
+          {
+            "day": 23,
+            "topic": {
+              "en": "Database CRUD Integration",
+              "ta": "தரவுத்தள CRUD ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 24,
+            "topic": {
+              "en": "Relationships and Constraints",
+              "ta": "உறவுகளும் கட்டுப்பாடுகளும்"
+            }
+          },
+          {
+            "day": 25,
+            "topic": {
+              "en": "Connecting PostgreSQL with FastAPI",
+              "ta": "PostgreSQL-ஐ FastAPI உடன் இணைத்தல்"
+            }
+          },
+          {
+            "day": 26,
+            "topic": {
+              "en": "Introduction to SQLAlchemy ORM",
+              "ta": "SQLAlchemy ORM அறிமுகம்"
+            }
+          },
+          {
+            "day": 27,
+            "topic": {
+              "en": "SQLAlchemy Models",
+              "ta": "SQLAlchemy மாதிரிகள்"
+            }
+          },
+          {
+            "day": 28,
+            "topic": {
+              "en": "Database Sessions and CRUD",
+              "ta": "தரவுத்தள அமர்வுகளும் CRUD-உம்"
+            }
+          },
+          {
+            "day": 29,
+            "topic": {
+              "en": "Relationships Using ORM",
+              "ta": "ORM மூலம் உறவுகள்"
+            }
+          },
+          {
+            "day": 30,
+            "topic": {
+              "en": "Database Migrations with Alembic",
+              "ta": "Alembic மூலம் தரவுத்தள இடம்பெயர்வுகள்"
+            }
+          },
+          {
+            "day": 31,
+            "topic": {
+              "en": "Layered Backend Architecture",
+              "ta": "அடுக்கு பின்தள கட்டமைப்பு"
+            }
+          },
+          {
+            "day": 32,
+            "topic": {
+              "en": "Repository Pattern",
+              "ta": "Repository முறை"
+            }
+          },
+          {
+            "day": 33,
+            "topic": {
+              "en": "Dependency Injection",
+              "ta": "சார்பு உட்செலுத்தல்"
+            }
+          },
+          {
+            "day": 34,
+            "topic": {
+              "en": "Configuration and Environment Management",
+              "ta": "கட்டமைப்பும் சூழல் மேலாண்மையும்"
+            }
+          },
+          {
+            "day": 35,
+            "topic": {
+              "en": "API Standards, Pagination and Filtering",
+              "ta": "API தரநிலைகள், பக்கமாக்கல் மற்றும் வடிகட்டல்"
+            }
+          },
+          {
+            "day": 36,
+            "topic": {
+              "en": "Database-Driven Project Development",
+              "ta": "தரவுத்தள அடிப்படையிலான திட்ட மேம்பாடு"
+            }
+          },
+          {
+            "day": 37,
+            "topic": {
+              "en": "Advanced CRUD Integration",
+              "ta": "மேம்பட்ட CRUD ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 38,
+            "topic": {
+              "en": "API and Database Testing",
+              "ta": "API மற்றும் தரவுத்தள சோதனை"
+            }
+          },
+          {
+            "day": 39,
+            "topic": {
+              "en": "Architecture Review and Improvements",
+              "ta": "கட்டமைப்பு மதிப்பாய்வும் மேம்பாடும்"
+            }
+          },
+          {
+            "day": 40,
+            "topic": {
+              "en": "Database & API Architecture Assessment",
+              "ta": "தரவுத்தள மற்றும் API கட்டமைப்பு மதிப்பீடு"
+            }
+          },
+          {
+            "day": 41,
+            "topic": {
+              "en": "Authentication Fundamentals",
+              "ta": "அங்கீகார அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 42,
+            "topic": {
+              "en": "Password Hashing and Security",
+              "ta": "கடவுச்சொல் ஹாஷிங்கும் பாதுகாப்பும்"
+            }
+          },
+          {
+            "day": 43,
+            "topic": {
+              "en": "JWT Authentication",
+              "ta": "JWT அங்கீகாரம்"
+            }
+          },
+          {
+            "day": 44,
+            "topic": {
+              "en": "Protected APIs",
+              "ta": "பாதுகாக்கப்பட்ட APIகள்"
+            }
+          },
+          {
+            "day": 45,
+            "topic": {
+              "en": "Role-Based Access Control (RBAC)",
+              "ta": "பங்கு அடிப்படையிலான அணுகல் கட்டுப்பாடு (RBAC)"
+            }
+          },
+          {
+            "day": 46,
+            "topic": {
+              "en": "API Security Fundamentals",
+              "ta": "API பாதுகாப்பு அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 47,
+            "topic": {
+              "en": "CORS & Secure Configuration",
+              "ta": "CORS மற்றும் பாதுகாப்பான கட்டமைப்பு"
+            }
+          },
+          {
+            "day": 48,
+            "topic": {
+              "en": "File Handling",
+              "ta": "கோப்பு கையாளுதல்"
+            }
+          },
+          {
+            "day": 49,
+            "topic": {
+              "en": "Background Tasks & Notifications",
+              "ta": "பின்னணிப் பணிகளும் அறிவிப்புகளும்"
+            }
+          },
+          {
+            "day": 50,
+            "topic": {
+              "en": "Advanced API Workflows",
+              "ta": "மேம்பட்ட API பணிப்பாய்வுகள்"
+            }
+          },
+          {
+            "day": 51,
+            "topic": {
+              "en": "Testing with Pytest",
+              "ta": "Pytest மூலம் சோதனை"
+            }
+          },
+          {
+            "day": 52,
+            "topic": {
+              "en": "API Testing",
+              "ta": "API சோதனை"
+            }
+          },
+          {
+            "day": 53,
+            "topic": {
+              "en": "Database Testing",
+              "ta": "தரவுத்தள சோதனை"
+            }
+          },
+          {
+            "day": 54,
+            "topic": {
+              "en": "Performance and Optimisation",
+              "ta": "செயல்திறனும் மேம்படுத்தலும்"
+            }
+          },
+          {
+            "day": 55,
+            "topic": {
+              "en": "Logging and Monitoring",
+              "ta": "பதிவும் கண்காணிப்பும்"
+            }
+          },
+          {
+            "day": 56,
+            "topic": {
+              "en": "Production Preparation",
+              "ta": "தயாரிப்புக்கான தயாரிப்பு"
+            }
+          },
+          {
+            "day": 57,
+            "topic": {
+              "en": "Deployment Fundamentals",
+              "ta": "வெளியீட்டு அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 58,
+            "topic": {
+              "en": "Production API Documentation",
+              "ta": "தயாரிப்பு API ஆவணப்படுத்தல்"
+            }
+          },
+          {
+            "day": 59,
+            "topic": {
+              "en": "Final Testing & Bug Fixing",
+              "ta": "இறுதிச் சோதனையும் பிழைத் திருத்தமும்"
+            }
+          },
+          {
+            "day": 60,
+            "topic": {
+              "en": "Final Project Showcase",
+              "ta": "இறுதித் திட்டக் காட்சி"
+            }
+          }
+        ],
+        "notes": []
+      },
+      {
+        "slug": "build-your-webapp",
+        "number": 6,
+        "name": {
+          "en": "Build Your WebApp",
+          "ta": "Build Your WebApp"
+        },
+        "stage": "II",
+        "durationWeeks": 16,
+        "daysCount": 80,
+        "hours": 160,
+        "description": {
+          "en": "End-to-end full-stack development. Students may choose their own domain for a real-world Business Operations Management WebApp.",
+          "ta": "முழு அடுக்கு மேம்பாடு. உண்மையான வணிக செயல்பாட்டு மேலாண்மை WebApp-க்கு மாணவர்கள் தங்கள் துறையைத் தேர்வு செய்யலாம்."
+        },
+        "audience": null,
+        "outcomes": [
+          {
+            "en": "End-to-end full-stack application development",
+            "ta": "முழுமையான முழு அடுக்கு பயன்பாட்டு மேம்பாடு"
+          }
+        ],
+        "technologies": [
+          "React",
+          "Vite",
+          "Material UI",
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "SQLAlchemy",
+          "Alembic",
+          "JWT"
+        ],
+        "flagship": {
+          "en": "Business Operations Management WebApp",
+          "ta": "வணிக செயல்பாட்டு மேலாண்மை WebApp"
+        },
+        "language": null,
+        "subcourses": [
+          {
+            "slug": "webapp-foundations",
+            "name": {
+              "en": "WebApp Foundations",
+              "ta": "WebApp Foundations"
+            }
+          },
+          {
+            "slug": "data-backend-integration",
+            "name": {
+              "en": "Data & Backend Integration",
+              "ta": "Data & Backend Integration"
+            }
+          },
+          {
+            "slug": "application-engineering",
+            "name": {
+              "en": "Application Engineering",
+              "ta": "Application Engineering"
+            }
+          },
+          {
+            "slug": "testing-deployment",
+            "name": {
+              "en": "Testing & Deployment",
+              "ta": "Testing & Deployment"
+            }
+          }
+        ],
+        "days": [
+          {
+            "day": 1,
+            "topic": {
+              "en": "Introduction to Product Development and Problem Discovery",
+              "ta": "தயாரிப்பு மேம்பாடும் சிக்கல் கண்டறிதலும்"
+            }
+          },
+          {
+            "day": 2,
+            "topic": {
+              "en": "Requirement Gathering",
+              "ta": "தேவைகளைச் சேகரித்தல்"
+            }
+          },
+          {
+            "day": 3,
+            "topic": {
+              "en": "User Roles and Use Cases",
+              "ta": "பயனர் பங்குகளும் பயன்பாட்டு நிகழ்வுகளும்"
+            }
+          },
+          {
+            "day": 4,
+            "topic": {
+              "en": "Workflow Identification",
+              "ta": "பணிப்பாய்வு அடையாளம்"
+            }
+          },
+          {
+            "day": 5,
+            "topic": {
+              "en": "MVP Planning",
+              "ta": "MVP திட்டமிடல்"
+            }
+          },
+          {
+            "day": 6,
+            "topic": {
+              "en": "UI/UX Fundamentals",
+              "ta": "UI/UX அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 7,
+            "topic": {
+              "en": "Wireframing",
+              "ta": "கம்பிச்சட்ட வரைவு"
+            }
+          },
+          {
+            "day": 8,
+            "topic": {
+              "en": "Design Systems and Components",
+              "ta": "வடிவமைப்பு அமைப்புகளும் கூறுகளும்"
+            }
+          },
+          {
+            "day": 9,
+            "topic": {
+              "en": "Responsive Design",
+              "ta": "ஏற்பு வடிவமைப்பு"
+            }
+          },
+          {
+            "day": 10,
+            "topic": {
+              "en": "Interactive Prototype",
+              "ta": "ஊடாடும் மாதிரி"
+            }
+          },
+          {
+            "day": 11,
+            "topic": {
+              "en": "Full-Stack Architecture",
+              "ta": "முழு அடுக்கு கட்டமைப்பு"
+            }
+          },
+          {
+            "day": 12,
+            "topic": {
+              "en": "Entity Identification",
+              "ta": "பொருள் அடையாளம்"
+            }
+          },
+          {
+            "day": 13,
+            "topic": {
+              "en": "ER Diagrams and Database Design",
+              "ta": "ER வரைபடங்களும் தரவுத்தள வடிவமைப்பும்"
+            }
+          },
+          {
+            "day": 14,
+            "topic": {
+              "en": "API Contract Design",
+              "ta": "API ஒப்பந்த வடிவமைப்பு"
+            }
+          },
+          {
+            "day": 15,
+            "topic": {
+              "en": "Technical Planning",
+              "ta": "தொழில்நுட்பத் திட்டமிடல்"
+            }
+          },
+          {
+            "day": 16,
+            "topic": {
+              "en": "React and Vite Project Setup",
+              "ta": "React மற்றும் Vite திட்ட அமைப்பு"
+            }
+          },
+          {
+            "day": 17,
+            "topic": {
+              "en": "Material UI Integration",
+              "ta": "Material UI ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 18,
+            "topic": {
+              "en": "Component Structure and Architecture",
+              "ta": "கூறு அமைப்பும் கட்டமைப்பும்"
+            }
+          },
+          {
+            "day": 19,
+            "topic": {
+              "en": "React Router",
+              "ta": "React Router"
+            }
+          },
+          {
+            "day": 20,
+            "topic": {
+              "en": "Frontend Implementation Milestone",
+              "ta": "முன்தள செயலாக்க மைல்கல்"
+            }
+          },
+          {
+            "day": 21,
+            "topic": {
+              "en": "PostgreSQL Database Schema",
+              "ta": "PostgreSQL தரவுத்தள திட்டம்"
+            }
+          },
+          {
+            "day": 22,
+            "topic": {
+              "en": "Relationships and Constraints",
+              "ta": "உறவுகளும் கட்டுப்பாடுகளும்"
+            }
+          },
+          {
+            "day": 23,
+            "topic": {
+              "en": "SQLAlchemy ORM Integration",
+              "ta": "SQLAlchemy ORM ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 24,
+            "topic": {
+              "en": "Alembic Migrations",
+              "ta": "Alembic இடம்பெயர்வுகள்"
+            }
+          },
+          {
+            "day": 25,
+            "topic": {
+              "en": "Database CRUD Operations",
+              "ta": "தரவுத்தள CRUD செயல்பாடுகள்"
+            }
+          },
+          {
+            "day": 26,
+            "topic": {
+              "en": "FastAPI Backend Structure",
+              "ta": "FastAPI பின்தள அமைப்பு"
+            }
+          },
+          {
+            "day": 27,
+            "topic": {
+              "en": "API Implementation",
+              "ta": "API செயலாக்கம்"
+            }
+          },
+          {
+            "day": 28,
+            "topic": {
+              "en": "Business Logic and Services",
+              "ta": "வணிக தர்க்கமும் சேவைகளும்"
+            }
+          },
+          {
+            "day": 29,
+            "topic": {
+              "en": "Error Handling",
+              "ta": "பிழை கையாளுதல்"
+            }
+          },
+          {
+            "day": 30,
+            "topic": {
+              "en": "API Documentation",
+              "ta": "API ஆவணப்படுத்தல்"
+            }
+          },
+          {
+            "day": 31,
+            "topic": {
+              "en": "HTTP Communication",
+              "ta": "HTTP தொடர்பு"
+            }
+          },
+          {
+            "day": 32,
+            "topic": {
+              "en": "Frontend API Integration",
+              "ta": "முன்தள API ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 33,
+            "topic": {
+              "en": "Dynamic Data Rendering",
+              "ta": "இயங்குநிலை தரவு காட்சி"
+            }
+          },
+          {
+            "day": 34,
+            "topic": {
+              "en": "Forms and Backend Submission",
+              "ta": "படிவங்களும் பின்தள சமர்ப்பிப்பும்"
+            }
+          },
+          {
+            "day": 35,
+            "topic": {
+              "en": "Full-Stack Workflow",
+              "ta": "முழு அடுக்கு பணிப்பாய்வு"
+            }
+          },
+          {
+            "day": 36,
+            "topic": {
+              "en": "Full-Stack Integration",
+              "ta": "முழு அடுக்கு ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 37,
+            "topic": {
+              "en": "End-to-End CRUD",
+              "ta": "முழுமையான CRUD"
+            }
+          },
+          {
+            "day": 38,
+            "topic": {
+              "en": "Integration Testing",
+              "ta": "ஒருங்கிணைப்புச் சோதனை"
+            }
+          },
+          {
+            "day": 39,
+            "topic": {
+              "en": "Bug Fixing and Improvements",
+              "ta": "பிழைத் திருத்தமும் மேம்பாடும்"
+            }
+          },
+          {
+            "day": 40,
+            "topic": {
+              "en": "Data & Backend Integration Assessment",
+              "ta": "தரவு மற்றும் பின்தள ஒருங்கிணைப்பு மதிப்பீடு"
+            }
+          },
+          {
+            "day": 41,
+            "topic": {
+              "en": "User Registration",
+              "ta": "பயனர் பதிவு"
+            }
+          },
+          {
+            "day": 42,
+            "topic": {
+              "en": "Password Hashing",
+              "ta": "கடவுச்சொல் ஹாஷிங்"
+            }
+          },
+          {
+            "day": 43,
+            "topic": {
+              "en": "JWT Authentication",
+              "ta": "JWT அங்கீகாரம்"
+            }
+          },
+          {
+            "day": 44,
+            "topic": {
+              "en": "Frontend Authentication",
+              "ta": "முன்தள அங்கீகாரம்"
+            }
+          },
+          {
+            "day": 45,
+            "topic": {
+              "en": "User Profile Management",
+              "ta": "பயனர் சுயவிவர மேலாண்மை"
+            }
+          },
+          {
+            "day": 46,
+            "topic": {
+              "en": "Authorisation Fundamentals",
+              "ta": "அனுமதி அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 47,
+            "topic": {
+              "en": "Role-Based Access Control",
+              "ta": "பங்கு அடிப்படையிலான அணுகல் கட்டுப்பாடு"
+            }
+          },
+          {
+            "day": 48,
+            "topic": {
+              "en": "Protected Backend APIs",
+              "ta": "பாதுகாக்கப்பட்ட பின்தள APIகள்"
+            }
+          },
+          {
+            "day": 49,
+            "topic": {
+              "en": "Protected Frontend Pages",
+              "ta": "பாதுகாக்கப்பட்ட முன்தளப் பக்கங்கள்"
+            }
+          },
+          {
+            "day": 50,
+            "topic": {
+              "en": "Multi-User Testing",
+              "ta": "பல பயனர் சோதனை"
+            }
+          },
+          {
+            "day": 51,
+            "topic": {
+              "en": "Business Workflow Engineering",
+              "ta": "வணிகப் பணிப்பாய்வு பொறியியல்"
+            }
+          },
+          {
+            "day": 52,
+            "topic": {
+              "en": "Notification Integration",
+              "ta": "அறிவிப்பு ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 53,
+            "topic": {
+              "en": "File Uploads",
+              "ta": "கோப்பு பதிவேற்றங்கள்"
+            }
+          },
+          {
+            "day": 54,
+            "topic": {
+              "en": "Search and Filtering",
+              "ta": "தேடலும் வடிகட்டலும்"
+            }
+          },
+          {
+            "day": 55,
+            "topic": {
+              "en": "Reports and Dashboard",
+              "ta": "அறிக்கைகளும் முகப்புப் பலகையும்"
+            }
+          },
+          {
+            "day": 56,
+            "topic": {
+              "en": "Advanced Application Integration",
+              "ta": "மேம்பட்ட பயன்பாட்டு ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 57,
+            "topic": {
+              "en": "Database Transactions",
+              "ta": "தரவுத்தள பரிவர்த்தனைகள்"
+            }
+          },
+          {
+            "day": 58,
+            "topic": {
+              "en": "User Experience Improvements",
+              "ta": "பயனர் அனுபவ மேம்பாடுகள்"
+            }
+          },
+          {
+            "day": 59,
+            "topic": {
+              "en": "Application Review",
+              "ta": "பயன்பாட்டு மதிப்பாய்வு"
+            }
+          },
+          {
+            "day": 60,
+            "topic": {
+              "en": "Application Engineering Assessment",
+              "ta": "பயன்பாட்டுப் பொறியியல் மதிப்பீடு"
+            }
+          },
+          {
+            "day": 61,
+            "topic": {
+              "en": "Software Testing Fundamentals",
+              "ta": "மென்பொருள் சோதனை அடிப்படைகள்"
+            }
+          },
+          {
+            "day": 62,
+            "topic": {
+              "en": "Backend Testing",
+              "ta": "பின்தளச் சோதனை"
+            }
+          },
+          {
+            "day": 63,
+            "topic": {
+              "en": "Frontend Testing",
+              "ta": "முன்தளச் சோதனை"
+            }
+          },
+          {
+            "day": 65,
+            "topic": {
+              "en": "Bug Tracking and Fixing",
+              "ta": "பிழை கண்காணிப்பும் திருத்தமும்"
+            }
+          },
+          {
+            "day": 66,
+            "topic": {
+              "en": "Application Security Review",
+              "ta": "பயன்பாட்டுப் பாதுகாப்பு மதிப்பாய்வு"
+            }
+          },
+          {
+            "day": 67,
+            "topic": {
+              "en": "Secrets and Configuration",
+              "ta": "ரகசியங்களும் கட்டமைப்பும்"
+            }
+          },
+          {
+            "day": 68,
+            "topic": {
+              "en": "Database Performance",
+              "ta": "தரவுத்தள செயல்திறன்"
+            }
+          },
+          {
+            "day": 69,
+            "topic": {
+              "en": "Frontend Performance",
+              "ta": "முன்தள செயல்திறன்"
+            }
+          },
+          {
+            "day": 70,
+            "topic": {
+              "en": "Reliability and Logging",
+              "ta": "நம்பகத்தன்மையும் பதிவும்"
+            }
+          },
+          {
+            "day": 71,
+            "topic": {
+              "en": "Production Architecture",
+              "ta": "தயாரிப்பு கட்டமைப்பு"
+            }
+          },
+          {
+            "day": 72,
+            "topic": {
+              "en": "Frontend Deployment",
+              "ta": "முன்தள வெளியீடு"
+            }
+          },
+          {
+            "day": 73,
+            "topic": {
+              "en": "Backend Deployment",
+              "ta": "பின்தள வெளியீடு"
+            }
+          },
+          {
+            "day": 74,
+            "topic": {
+              "en": "Database Deployment",
+              "ta": "தரவுத்தள வெளியீடு"
+            }
+          },
+          {
+            "day": 75,
+            "topic": {
+              "en": "Production Integration",
+              "ta": "தயாரிப்பு ஒருங்கிணைப்பு"
+            }
+          },
+          {
+            "day": 76,
+            "topic": {
+              "en": "Production Testing",
+              "ta": "தயாரிப்புச் சோதனை"
+            }
+          },
+          {
+            "day": 77,
+            "topic": {
+              "en": "Final Bug Fixes",
+              "ta": "இறுதிப் பிழைத் திருத்தங்கள்"
+            }
+          },
+          {
+            "day": 78,
+            "topic": {
+              "en": "Documentation and Handover",
+              "ta": "ஆவணப்படுத்தலும் ஒப்படைப்பும்"
+            }
+          },
+          {
+            "day": 79,
+            "topic": {
+              "en": "Final Presentation Preparation",
+              "ta": "இறுதி விளக்கக்காட்சித் தயாரிப்பு"
+            }
+          },
+          {
+            "day": 80,
+            "topic": {
+              "en": "Final WebApp Showcase and Assessment",
+              "ta": "இறுதி WebApp காட்சி மற்றும் மதிப்பீடு"
+            }
+          }
+        ],
+        "notes": [
+          {
+            "en": "Day 64 is missing in the source workbook and is omitted here until it is confirmed.",
+            "ta": "மூலப் பணிப்புத்தகத்தில் 64ஆம் நாள் இல்லை; உறுதிப்படுத்தப்படும் வரை இங்கே காட்டப்படவில்லை."
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "kicker": {
+      "en": "Projects",
+      "ta": "திட்டங்கள்"
+    },
+    "title": {
+      "en": "What C-VERSE is building.",
+      "ta": "C-VERSE உருவாக்குவது."
+    },
+    "emptyTitle": {
+      "en": "No confirmed projects to show yet.",
+      "ta": "காட்ட உறுதிப்படுத்தப்பட்ட திட்டங்கள் இன்னும் இல்லை."
+    },
+    "emptyBody": {
+      "en": "This page lists only projects C-VERSE is directly involved in. Confirmed names, roles, and links will appear here when they are ready.",
+      "ta": "C-VERSE நேரடியாக ஈடுபடும் திட்டங்கள் மட்டுமே இங்கே இடம்பெறும். உறுதிப்படுத்தப்பட்ட பெயர்கள், பங்குகள், இணைப்புகள் தயாரானதும் இங்கே வரும்."
+    },
+    "items": []
+  },
+  "stories": {
+    "kicker": {
+      "en": "Stories",
+      "ta": "கதைகள்"
+    },
+    "title": {
+      "en": "People and experiences, published with permission.",
+      "ta": "அனுமதியுடன் வெளியிடப்படும் மக்களும் அனுபவங்களும்."
+    },
+    "emptyTitle": {
+      "en": "No approved stories to show yet.",
+      "ta": "காட்ட அங்கீகரிக்கப்பட்ட கதைகள் இன்னும் இல்லை."
+    },
+    "emptyBody": {
+      "en": "Stories appear here only after they are approved, credited accurately, and cleared for names, images, and student work.",
+      "ta": "கதைகள் அங்கீகரிக்கப்பட்டு, சரியாகப் பெயரிடப்பட்டு, பெயர்கள், படங்கள், மாணவர் படைப்புகளுக்கு அனுமதி கிடைத்த பிறகே இங்கே வரும்."
+    },
+    "featured": {
+      "en": "Featured",
+      "ta": "சிறப்பு"
+    },
+    "readStory": {
+      "en": "Read story",
+      "ta": "கதையைப் பாருங்கள்"
+    },
+    "detail": {
+      "backToStories": {
+        "en": "Back to Stories",
+        "ta": "கதைகளுக்குத் திரும்பு"
+      },
+      "jumpToChapter": {
+        "en": "Jump to chapter",
+        "ta": "அத்தியாயத்திற்குச் செல்"
+      },
+      "startCurriculum": {
+        "en": "Start with the Curriculum",
+        "ta": "பாடத்திட்டத்தில் தொடங்குங்கள்"
+      },
+      "knockToConnect": {
+        "en": "Knock to Connect",
+        "ta": "தொடர்புக்கு தட்டுங்கள்"
+      }
+    },
+    "featuredId": "founder",
+    "items": [
+      {
+        "slug": "founder",
+        "id": "founder",
+        "type": "founder",
+        "status": "approved",
+        "featured": true,
+        "consent": true,
+        "title": {
+          "en": "Karthick's Story",
+          "ta": null
+        },
+        "label": {
+          "en": "The Founder",
+          "ta": null
+        },
+        "name": "Karthick Ganesan",
+        "role": "Founder & Proprietor, C-VERSE",
+        "teaser": {
+          "en": "Driven by curiosity, creativity, and a constant desire to learn.",
+          "ta": null
+        },
+        "photo": null,
+        "pullQuote": {
+          "text": {
+            "en": "Life has no dead ends.",
+            "ta": null
+          },
+          "attribution": {
+            "en": "A lesson I learned at Delium and continue to live by.",
+            "ta": null
+          }
+        },
+        "chapters": [
+          {
+            "id": "roots",
+            "heading": {
+              "en": "Where it began",
+              "ta": null
+            },
+            "body": [
+              "I am Karthick Ganesan, from Patharai, a village in Tamil Nadu, driven by curiosity, creativity, and a constant desire to learn. My early education at Valliyappa Vidyalayam and Vani Vidyalaya shaped my values, while storytelling and mathematics nurtured my creative and analytical thinking."
+            ]
+          },
+          {
+            "id": "industry",
+            "heading": {
+              "en": "Meeting the industry",
+              "ta": null
+            },
+            "body": [
+              "With a degree in Mechanical Engineering, I began my professional journey at Titan Company Limited, where I personally experienced the gap between academic education and real-world industry expectations. At TNPL, I developed a habit of looking beyond routine tasks, identifying problems, organising processes, and thinking about how they could be improved digitally. At Creative Infotech, I explored sales, gaining an understanding of customer needs, business challenges, and the value of technology."
+            ]
+          },
+          {
+            "id": "software-ai",
+            "heading": {
+              "en": "Software and AI",
+              "ta": null
+            },
+            "body": [
+              "My transition into software development began at SSB Software, where I received practical exposure to software development and learned from experienced professionals. I later joined Delium, an AI-focused technology company, where I worked on AI-based solutions long before generative AI became mainstream. Working closely with its founders introduced me to startup culture, product development, and the possibilities of artificial intelligence."
+            ]
+          },
+          {
+            "id": "the-gap",
+            "heading": {
+              "en": "The gap I kept seeing",
+              "ta": null
+            },
+            "body": [
+              "During recruitment drives at Delium, I noticed that many students could answer theoretical questions but struggled to apply their knowledge practically. I realised this was not just a gap I had experienced after graduation; many students faced the same challenge. Teaching had always been part of my journey, from helping classmates and teaching children to conducting sessions for college students."
+            ]
+          },
+          {
+            "id": "mentoring",
+            "heading": {
+              "en": "Mentoring and building",
+              "ta": null
+            },
+            "body": [
+              "I returned to SSB Software, where I worked as a Software Developer, Team Lead, Product Lead, and Trainer. I mentored aspiring developers, encouraged them to identify their own project ideas, and guided them in turning those ideas into working applications. During this phase, I also witnessed the early development of SkillSort, an initiative started by SSB's founder. Being part of that journey helped me understand what it takes to build, operate, and sustain a company."
+            ]
+          },
+          {
+            "id": "breadth",
+            "heading": {
+              "en": "Years of experience",
+              "ta": null
+            },
+            "body": [
+              "I later joined GoFrugal as a Software Developer for six months, followed by Zoho Corporation, where I gained valuable experience in backend engineering, large-scale projects, and the broader technology industry. Over the years, I have brought together experiences from engineering, business, software development, artificial intelligence, mentoring, and creative exploration."
+            ]
+          },
+          {
+            "id": "belief",
+            "heading": {
+              "en": "What I believe",
+              "ta": null
+            },
+            "body": [
+              "One belief has stayed with me: learning should go beyond understanding concepts. It should give people the confidence and ability to create something of their own. Today, I want to share what I have learned and help the next generation explore technology through curiosity, creativity, and practical experience."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "games": {
+    "kicker": {
+      "en": "Games",
+      "ta": "விளையாட்டுகள்"
+    },
+    "title": {
+      "en": "Play it. Explore it. Change it. Share it.",
+      "ta": "விளையாடு. ஆராய். மாற்று. பகிர்."
+    },
+    "principle": {
+      "en": "Each published game keeps a read-only original. Your edits stay in this browser session and can be downloaded as HTML.",
+      "ta": "வெளியிடப்பட்ட ஒவ்வொரு விளையாட்டிற்கும் படிக்க-மட்டும் மூலம் இருக்கும். உங்கள் மாற்றங்கள் இந்த உலாவி அமர்வில் மட்டும் இருக்கும்; HTML ஆகப் பதிவிறக்கலாம்."
+    },
+    "emptyTitle": {
+      "en": "No confirmed games are published yet.",
+      "ta": "உறுதிப்படுத்தப்பட்ட விளையாட்டுகள் இன்னும் வெளியிடப்படவில்லை."
+    },
+    "emptyBody": {
+      "en": "Verse-Run and MAZE CODE are known names. Live builds will appear here only after the playable files are confirmed.",
+      "ta": "Verse-Run மற்றும் MAZE CODE அறியப்பட்ட பெயர்கள். விளையாடக்கூடிய கோப்புகள் உறுதிப்படுத்தப்பட்ட பிறகே இங்கே வரும்."
+    },
+    "submissionsNote": {
+      "en": "Game submissions are a future feature. This site does not accept uploads.",
+      "ta": "விளையாட்டு சமர்ப்பிப்பு எதிர்கால அம்சம். இந்த தளம் பதிவேற்றங்களை ஏற்காது."
+    },
+    "play": {
+      "en": "Play",
+      "ta": "விளையாடு"
+    },
+    "customise": {
+      "en": "Customise",
+      "ta": "தனிப்பயனாக்கு"
+    },
+    "exploreCode": {
+      "en": "Explore code",
+      "ta": "குறியீட்டை ஆராய்"
+    },
+    "editor": {
+      "en": "Editor",
+      "ta": "திருத்தி"
+    },
+    "download": {
+      "en": "Download",
+      "ta": "பதிவிறக்கு"
+    },
+    "original": {
+      "en": "Original",
+      "ta": "மூலம்"
+    },
+    "modified": {
+      "en": "Your copy",
+      "ta": "உங்கள் நகல்"
+    },
+    "reset": {
+      "en": "Reset to original",
+      "ta": "மூலத்திற்கு மீட்டமை"
+    },
+    "author": {
+      "en": "Author",
+      "ta": "ஆசிரியர்"
+    },
+    "featured": {
+      "en": "Featured",
+      "ta": "சிறப்பு"
+    },
+    "preview": {
+      "en": "Preview",
+      "ta": "முன்னோட்டம்"
+    },
+    "diff": {
+      "en": "Original vs modified",
+      "ta": "மூலம் மற்றும் மாற்றம்"
+    },
+    "added": {
+      "en": "Added",
+      "ta": "சேர்க்கப்பட்டது"
+    },
+    "removed": {
+      "en": "Removed",
+      "ta": "நீக்கப்பட்டது"
+    },
+    "avatar": {
+      "en": "Avatar colour",
+      "ta": "அவதார் நிறம்"
+    },
+    "theme": {
+      "en": "Theme colour",
+      "ta": "தீம் நிறம்"
+    },
+    "background": {
+      "en": "Background colour",
+      "ta": "பின்னணி நிறம்"
+    },
+    "items": []
+  },
+  "knock": {
+    "kicker": {
+      "en": "Knock",
+      "ta": "Knock"
+    },
+    "title": {
+      "en": "Have something in mind? Knock. We’re listening.",
+      "ta": "மனதில் ஏதேனும் உள்ளதா? Knock. நாங்கள் கேட்கிறோம்."
+    },
+    "body": {
+      "en": "Use a verified contact method below. This page does not collect a form.",
+      "ta": "கீழுள்ள உறுதிப்படுத்தப்பட்ட தொடர்பு முறையைப் பயன்படுத்துங்கள். இந்தப் பக்கம் படிவத்தைச் சேகரிக்காது."
+    },
+    "pathsTitle": {
+      "en": "You can Knock about",
+      "ta": "நீங்கள் Knock செய்யலாம்"
+    },
+    "paths": [
+      {
+        "en": "General enquiries",
+        "ta": "பொது விசாரணைகள்"
+      },
+      {
+        "en": "Course enquiries",
+        "ta": "படிப்பு விசாரணைகள்"
+      },
+      {
+        "en": "Collaboration",
+        "ta": "ஒத்துழைப்பு"
+      },
+      {
+        "en": "Project contributions",
+        "ta": "திட்டப் பங்களிப்புகள்"
+      },
+      {
+        "en": "Ideas and suggestions",
+        "ta": "யோசனைகளும் பரிந்துரைகளும்"
+      }
+    ]
+  },
+  "legal": {
+    "reviewBanner": {
+      "en": "This page describes the current website. It needs review by qualified counsel before it is treated as final legal text.",
+      "ta": "இந்தப் பக்கம் தற்போதைய வலைத்தளத்தை விவரிக்கிறது. இறுதி சட்ட உரையாகக் கருதும் முன் தகுதியான வழக்கறிஞரின் மதிப்பாய்வு தேவை."
+    },
+    "privacy": {
+      "title": {
+        "en": "Privacy Policy",
+        "ta": "தனியுரிமைக் கொள்கை"
+      },
+      "updated": {
+        "en": "Last updated: 19 December 2026",
+        "ta": "கடைசியாக புதுப்பிக்கப்பட்டது: 19 டிசம்பர் 2026"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "What this site is",
+            "ta": "இந்த தளம் என்ன"
+          },
+          "body": {
+            "en": "cverse.co.in is a static website for C-VERSE. It does not use accounts, payments, analytics, or advertising trackers.",
+            "ta": "cverse.co.in என்பது C-VERSE-க்கான நிலையான வலைத்தளம். கணக்குகள், கட்டணம், பகுப்பாய்வு அல்லது விளம்பர கண்காணிப்பு இல்லை."
+          }
+        },
+        {
+          "heading": {
+            "en": "What this site stores",
+            "ta": "இந்த தளம் என்ன சேமிக்கிறது"
+          },
+          "body": {
+            "en": "The language choice (English or Tamil) and the light or dark theme choice are stored in your browser local storage. Game edits, if a game is published later, stay in the browser session and are not uploaded.",
+            "ta": "மொழித் தேர்வு (ஆங்கிலம் அல்லது தமிழ்) மற்றும் ஒளி அல்லது இருள் தோற்றத் தேர்வு உங்கள் உலாவியின் local storage-இல் சேமிக்கப்படும். விளையாட்டு வெளியிடப்பட்டால், மாற்றங்கள் உலாவி அமர்வில் மட்டும் இருக்கும்; பதிவேற்றப்படாது."
+          }
+        },
+        {
+          "heading": {
+            "en": "Hosting",
+            "ta": "ஹோஸ்டிங்"
+          },
+          "body": {
+            "en": "The site is hosted on GitHub Pages. GitHub may process technical request logs according to GitHub’s own terms. C-VERSE does not run a separate application server for this site.",
+            "ta": "தளம் GitHub Pages-இல் ஹோஸ்ட் செய்யப்படுகிறது. GitHub தனது விதிகளின்படி தொழில்நுட்ப கோரிக்கை பதிவுகளைச் செயலாக்கலாம். இந்த தளத்திற்கு C-VERSE தனி பயன்பாட்டு சேவையகத்தை இயக்கவில்லை."
+          }
+        },
+        {
+          "heading": {
+            "en": "Contact links",
+            "ta": "தொடர்பு இணைப்புகள்"
+          },
+          "body": {
+            "en": "Knock offers WhatsApp, phone, email, website, and map links. If you use those services, WhatsApp, your phone carrier, your email provider, or Google Maps will handle that communication under their own policies. This website does not receive a contact form.",
+            "ta": "Knock பக்கத்தில் WhatsApp, தொலைபேசி, மின்னஞ்சல், வலைத்தளம் மற்றும் வரைபட இணைப்புகள் உள்ளன. அவற்றைப் பயன்படுத்தினால் அந்த சேவைகள் தங்கள் கொள்கையின்படி தொடர்பைக் கையாளும். இந்த வலைத்தளம் தொடர்புப் படிவத்தைப் பெறாது."
+          }
+        },
+        {
+          "heading": {
+            "en": "Contact for privacy questions",
+            "ta": "தனியுரிமை கேள்விகளுக்கான தொடர்பு"
+          },
+          "body": {
+            "en": "Email hi@cverse.co.in.",
+            "ta": "மின்னஞ்சல் hi@cverse.co.in."
+          }
+        }
+      ]
+    },
+    "terms": {
+      "title": {
+        "en": "Terms",
+        "ta": "விதிமுறைகள்"
+      },
+      "updated": {
+        "en": "Last updated: 19 December 2026",
+        "ta": "கடைசியாக புதுப்பிக்கப்பட்டது: 19 டிசம்பர் 2026"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Using this site",
+            "ta": "இந்த தளத்தைப் பயன்படுத்துதல்"
+          },
+          "body": {
+            "en": "You may browse the published pages, switch language, and use the listed contact links. Do not attempt to disrupt the site or misuse contact channels.",
+            "ta": "வெளியிடப்பட்ட பக்கங்களைப் பார்க்கலாம், மொழியை மாற்றலாம், பட்டியலிடப்பட்ட தொடர்பு இணைப்புகளைப் பயன்படுத்தலாம். தளத்தை சீர்குலைக்கவோ தொடர்பு வழிகளை தவறாகப் பயன்படுத்தவோ வேண்டாம்."
+          }
+        },
+        {
+          "heading": {
+            "en": "Site content",
+            "ta": "தள உள்ளடக்கம்"
+          },
+          "body": {
+            "en": "Course names, contact details, and other published facts come from C-VERSE source material. Unconfirmed items are left empty rather than filled with placeholders.",
+            "ta": "படிப்புப் பெயர்கள், தொடர்பு விவரங்கள் மற்றும் பிற வெளியிடப்பட்ட உண்மைகள் C-VERSE மூலப் பொருளிலிருந்து வருகின்றன. உறுதிப்படுத்தப்படாதவை இடநிரப்பிகளால் நிரப்பப்படாமல் காலியாக விடப்படும்."
+          }
+        },
+        {
+          "heading": {
+            "en": "Games and code editing",
+            "ta": "விளையாட்டுகளும் குறியீடு திருத்தமும்"
+          },
+          "body": {
+            "en": "When games are published, originals stay read-only. Visitor edits are temporary, run in a sandbox, and can be downloaded as HTML. Game submissions are not accepted on this site yet. Submitters would retain ownership unless a separate written agreement says otherwise; any licence to C-VERSE would be limited to review, testing, and if selected, hosting and display.",
+            "ta": "விளையாட்டுகள் வெளியிடப்படும்போது மூலங்கள் படிக்க-மட்டும் இருக்கும். பார்வையாளர் மாற்றங்கள் தற்காலிகம்; sandbox-இல் இயங்கும்; HTML ஆகப் பதிவிறக்கலாம். விளையாட்டு சமர்ப்பிப்புகள் இன்னும் ஏற்கப்படவில்லை. தனி எழுத்து ஒப்பந்தம் இல்லாவிட்டால் சமர்ப்பிப்பவர் உரிமையைத் தக்கவைப்பார்; C-VERSE உரிமம் மதிப்பாய்வு, சோதனை, தேர்ந்தெடுக்கப்பட்டால் ஹோஸ்டிங் மற்றும் காட்சிக்கு மட்டும்."
+          }
+        },
+        {
+          "heading": {
+            "en": "Names, photos, and student work",
+            "ta": "பெயர்கள், புகைப்படங்கள், மாணவர் படைப்பு"
+          },
+          "body": {
+            "en": "Names, photos, testimonials, and student work are published only with permission. Parent or guardian consent is required for minors.",
+            "ta": "பெயர்கள், புகைப்படங்கள், சான்றுரைகள், மாணவர் படைப்பு ஆகியவை அனுமதியுடன் மட்டுமே வெளியிடப்படும். சிறார்களுக்கு பெற்றோர் அல்லது பாதுகாவலர் ஒப்புதல் தேவை."
+          }
+        },
+        {
+          "heading": {
+            "en": "Availability",
+            "ta": "கிடைக்கும் தன்மை"
+          },
+          "body": {
+            "en": "The site is provided as a static public website. Pages or features may change as confirmed content is added.",
+            "ta": "தளம் நிலையான பொது வலைத்தளமாக வழங்கப்படுகிறது. உறுதிப்படுத்தப்பட்ட உள்ளடக்கம் சேர்க்கப்படும்போது பக்கங்கள் அல்லது அம்சங்கள் மாறலாம்."
+          }
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "title": {
+      "en": "This page is not here.",
+      "ta": "இந்தப் பக்கம் இங்கே இல்லை."
+    },
+    "body": {
+      "en": "The link may be outdated, or the page may not exist.",
+      "ta": "இணைப்பு பழையதாக இருக்கலாம், அல்லது பக்கம் இல்லாமல் இருக்கலாம்."
+    },
+    "home": {
+      "en": "Back to Hi",
+      "ta": "Hi-க்குத் திரும்பு"
+    }
+  }
+}

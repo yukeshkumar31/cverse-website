@@ -1,0 +1,73 @@
+:root {
+  --brand-cobalt: #2563eb;
+  --accent-amber: #eb6a29;
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --wrap: min(1280px, calc(100% - 64px));
+  --header-h: 72px;
+  --page-margin: 32px;
+
+  --font: 'Instrument Sans', 'Noto Sans Tamil', sans-serif;
+  --display: 'Mulish', 'Noto Sans Tamil', sans-serif;
+  --mono: 'Source Code Pro', 'Noto Sans Tamil', ui-monospace, monospace;
+
+  --ease-state: ease-out;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+  --duration-state: 150ms;
+  --duration-enter: 250ms;
+  --duration-exit: 150ms;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --section: 64px;
+  --section-lg: 96px;
+
+  --display-lg-size: 56px;
+  --display-lg-line: 64px;
+  --display-lg-track: -1.5px;
+  --display-md-size: 44px;
+  --display-md-line: 52px;
+  --display-md-track: -1px;
+  --headline-lg-size: 36px;
+  --headline-lg-line: 44px;
+  --headline-lg-track: -0.5px;
+  --headline-md-size: 24px;
+  --headline-md-line: 32px;
+  --headline-md-track: -0.25px;
+  --title-lg-size: 20px;
+  --title-lg-line: 28px;
+  --title-md-size: 16px;
+  --title-md-line: 24px;
+  --body-lg-size: 18px;
+  --body-lg-line: 28px;
+  --body-md-size: 15px;
+  --body-md-line: 24px;
+  --label-lg-size: 14px;
+  --label-lg-line: 20px;
+  --label-sm-size: 12px;
+  --label-sm-line: 16px;
+  --label-sm-track: 0.25px;
+  --mono-sm-size: 12px;
+  --mono-sm-line: 16px;
+  --mono-sm-track: 0.5px;
+
+  --text-xs: var(--label-sm-size);
+  --text-sm: var(--label-lg-size);
+  --text-md: var(--body-md-size);
+  --text-lg: var(--body-lg-size);
+  --text-xl: var(--title-lg-size);
+  --display-lg: var(--display-lg-size);
+  --display-md: var(--display-md-size);
+  --headline-lg: var(--headline-lg-size);
+  --headline-md: var(--headline-md-size);
+}

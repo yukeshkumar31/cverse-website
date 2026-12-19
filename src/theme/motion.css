@@ -1,0 +1,15 @@
+:root {
+  --motion-state: var(--duration-state) var(--ease-state);
+  --motion-enter: var(--duration-enter) var(--ease);
+  --motion-exit: var(--duration-exit) var(--ease-exit);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

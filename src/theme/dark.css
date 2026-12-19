@@ -1,0 +1,54 @@
+:root,
+:root[data-theme='dark'] {
+  --primary: #b4c5ff;
+  --on-primary: #002a78;
+  --primary-container: #2563eb;
+  --on-primary-container: #eeefff;
+  --secondary: #b4c5ff;
+  --on-secondary: #182d63;
+  --secondary-container: #33467e;
+  --on-secondary-container: #a4b6f5;
+  --tertiary: #ffb596;
+  --on-tertiary: #581e00;
+  --tertiary-container: #bc4800;
+  --on-tertiary-container: #ffede6;
+  --error: #ffb4ab;
+  --on-error: #690005;
+  --bg: #11131b;
+  --on-background: #e1e2ed;
+  --surface: #11131b;
+  --surface-lowest: #0c0e16;
+  --surface-low: #191b23;
+  --surface-container-low: var(--surface-low);
+  --surface-container: #1d1f27;
+  --surface-high: #282a32;
+  --surface-highest: #32343d;
+  --ink: #e1e2ed;
+  --muted: #c3c6d7;
+  --outline: #8d90a0;
+  --line: #434655;
+  --line-strong: #8d90a0;
+
+  --bg-2: var(--surface-low);
+  --surface-card: var(--surface-low);
+  --blue: var(--primary);
+  --cyan: var(--primary);
+  --gold: var(--tertiary);
+  --amber: var(--accent-amber);
+  --cobalt: var(--brand-cobalt);
+  --glass: var(--surface-low);
+  --focus: var(--primary);
+  --header-bg: var(--surface);
+  --btn: var(--brand-cobalt);
+  --btn-ink: #ffffff;
+  --btn-hover: var(--primary);
+  --btn-hover-ink: var(--on-primary);
+  --chip-on: var(--ink);
+  --chip-on-ink: var(--bg);
+  --hover: rgba(180, 197, 255, 0.08);
+  --grid-line: rgba(141, 144, 160, 0.06);
+  --mark: rgba(180, 197, 255, 0.16);
+  --mark-strong: rgba(37, 99, 235, 0.55);
+  --mark-amber: rgba(235, 106, 41, 0.55);
+  --footer-bg: var(--surface-lowest);
+}

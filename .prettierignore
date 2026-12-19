@@ -1,0 +1,5 @@
+dist
+node_modules
+course
+package-lock.json
+content/site.content.json
